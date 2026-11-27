@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ascend — Scale Smarter, Not Harder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.143.0/build/three.module.js",
+  "three/examples/jsm/": "https://unpkg.com/three@0.143.0/examples/jsm/"
+}}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas class="planet-canvas" id="planet"></canvas>
+
+<div class="page" id="top">
+
+  <!-- 1 · HERO -->
+  <header class="hero">
+    <nav class="nav">
+      <a href="#top" class="brand"><span class="brand-mark">▲</span>Ascend</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#cta">Plans</a>
+        <a href="#features">Learning</a>
+      </div>
+      <a href="#cta" class="btn btn-ghost">Sign Up</a>
+    </nav>
+    <div class="hero-inner">
+      <h1 class="hero-title" data-reveal style="--rd:60ms">Scale Smarter,<br>Not <em>Harder</em></h1>
+      <p class="hero-sub" data-reveal style="--rd:180ms">Drive your funnel forward with clever workflows, analytics, and seamless lead management — all in one immersive command center.</p>
+      <div class="hero-actions" data-reveal style="--rd:300ms">
+        <a href="#cta" class="btn btn-primary">Start Free Right Now
+          <svg class="i" viewBox="0 0 24 24" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a href="#solutions" class="btn btn-outline">Schedule a Consult</a>
+      </div>
+    </div>
+    <div class="logos" data-reveal style="--rd:420ms">
+      <div class="logos-label">Trusted by fast-moving teams</div>
+      <div class="logos-row">
+        <span class="logo">Nimbus</span><span class="logo">Pluma</span><span class="logo">Citrus</span>
+        <span class="logo">Spider</span><span class="logo">Helod</span><span class="logo">Vertx</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2 · FEATURES -->
+  <section class="section features" id="features">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Everything in orbit</span>
+      <h2 data-reveal style="--rd:80ms">One platform to run the entire revenue engine</h2>
+      <p data-reveal style="--rd:160ms">Stop stitching tools together. Ascend unifies capture, automation, and insight into a single surface your whole team actually enjoys using.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="card" data-reveal style="--rd:0ms">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M6 9v3a3 3 0 0 0 3 3h3"/></svg></div>
+        <h3>Clever workflows</h3>
+        <p>Automate every hand-off with visual, branching pipelines that move deals forward while you sleep.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:90ms">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 16v-4"/><path d="M13 16V8"/><path d="M18 16v-7"/></svg></div>
+        <h3>Live analytics</h3>
+        <p>Real-time dashboards turn raw funnel data into the one number that tells you what to do next.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:180ms">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Seamless leads</h3>
+        <p>Capture, score, and route every lead automatically — no spreadsheet, no leak, no lag.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:270ms">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></div>
+        <h3>Instant triggers</h3>
+        <p>Fire actions across your stack the moment intent appears, in milliseconds not minutes.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:360ms">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Enterprise-grade</h3>
+        <p>SOC 2, SSO, and granular roles baked in — security that scales quietly with your team.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:450ms">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></div>
+        <h3>Global by default</h3>
+        <p>Multi-region, multi-currency, and low-latency everywhere your customers happen to be.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 · SHOWCASE + STATS -->
+  <section class="section showcase" id="solutions">
+    <div class="showcase-grid">
+      <div class="showcase-copy">
+        <span class="eyebrow" data-reveal>Built for momentum</span>
+        <h2 data-reveal style="--rd:90ms">See the whole funnel move in real time</h2>
+        <p data-reveal style="--rd:180ms">Every stage, every signal, every dollar — rendered live. Ascend gives operators the altitude to spot what’s working and the controls to double down instantly.</p>
+        <a href="#cta" class="btn btn-primary" data-reveal style="--rd:270ms">Explore the platform
+          <svg class="i" viewBox="0 0 24 24" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="dashboard" data-reveal style="--rd:160ms">
+        <div class="dash-top"><strong>Pipeline · Q3</strong><span class="dash-live">Live</span></div>
+        <div class="dash-bars">
+          <div class="dash-bar" style="height:62%;animation-delay:0ms"></div>
+          <div class="dash-bar" style="height:88%;animation-delay:90ms"></div>
+          <div class="dash-bar" style="height:47%;animation-delay:180ms"></div>
+          <div class="dash-bar" style="height:95%;animation-delay:270ms"></div>
+          <div class="dash-bar" style="height:71%;animation-delay:360ms"></div>
+          <div class="dash-bar" style="height:80%;animation-delay:450ms"></div>
+          <div class="dash-bar" style="height:58%;animation-delay:540ms"></div>
+        </div>
+        <div class="dash-rows">
+          <div class="dash-row"><span>New leads</span><div class="dash-track"><div class="dash-fill" style="--w:90%"></div></div></div>
+          <div class="dash-row"><span>Qualified</span><div class="dash-track"><div class="dash-fill" style="--w:72%"></div></div></div>
+          <div class="dash-row"><span>In negotiation</span><div class="dash-track"><div class="dash-fill" style="--w:48%"></div></div></div>
+          <div class="dash-row"><span>Closed won</span><div class="dash-track"><div class="dash-fill" style="--w:34%"></div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat" data-reveal style="--rd:0ms"><div class="stat-value">3.4×</div><div class="stat-label">Faster pipeline velocity</div></div>
+      <div class="stat" data-reveal style="--rd:80ms"><div class="stat-value">92%</div><div class="stat-label">Lead capture accuracy</div></div>
+      <div class="stat" data-reveal style="--rd:160ms"><div class="stat-value">11k+</div><div class="stat-label">Teams scaling on Ascend</div></div>
+      <div class="stat" data-reveal style="--rd:240ms"><div class="stat-value">$2.1B</div><div class="stat-label">Revenue influenced</div></div>
+    </div>
+  </section>
+
+  <!-- 4 · CTA + FOOTER -->
+  <section class="section cta" id="cta">
+    <div class="cta-card">
+      <span class="eyebrow" data-reveal style="--rd:60ms">Ready when you are</span>
+      <h2 data-reveal style="--rd:140ms">Put your growth on a new trajectory</h2>
+      <p data-reveal style="--rd:220ms">Launch in minutes. No credit card. Cancel anytime. Join thousands of teams compounding revenue on Ascend.</p>
+      <div class="hero-actions" data-reveal style="--rd:300ms">
+        <a href="#cta" class="btn btn-primary">Start Free Right Now
+          <svg class="i" viewBox="0 0 24 24" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a href="#cta" class="btn btn-outline">Talk to Sales</a>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-brand">
+        <a href="#top" class="brand"><span class="brand-mark">▲</span>Ascend</a>
+        <p>The revenue command center for ambitious teams.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Product</h4><a href="#features">Features</a><a href="#solutions">Solutions</a><a href="#cta">Plans</a></div>
+        <div><h4>Company</h4><a href="#top">About</a><a href="#top">Careers</a><a href="#top">Blog</a></div>
+        <div><h4>Legal</h4><a href="#top">Privacy</a><a href="#top">Terms</a><a href="#top">Security</a></div>
+      </div>
+    </footer>
+    <div class="copyright"><span id="year"></span> Ascend, Inc. — Built among the stars.</div>
+  </section>
+
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
