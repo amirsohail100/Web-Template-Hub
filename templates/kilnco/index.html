@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiln &amp; Co. — Handmade Ceramics</title>
+<meta name="description" content="Kiln & Co. makes small-batch, hand-thrown ceramics in a sunlit studio. Every piece is one of a kind.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="brand">Kiln <em>&amp;</em> Co.</div>
+  <div class="count" id="count">000<span>%</span></div>
+</div>
+
+<!-- Header -->
+<header id="top">
+  <div class="bar">
+    <a href="#home" class="logo">Kiln <em>&amp;</em> Co.</a>
+    <nav class="main" aria-label="Primary">
+      <ul>
+        <li><a href="#pieces">Pieces</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#voices">Voices</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobile" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+<nav id="mobile" aria-label="Mobile">
+  <a href="#pieces">Pieces</a>
+  <a href="#process">Process</a>
+  <a href="#voices">Voices</a>
+  <a href="#visit">Visit</a>
+</nav>
+
+<main>
+  <!-- Hero -->
+  <section class="hero wrap" id="home" style="padding-block:0">
+    <div class="hero-ring" aria-hidden="true"></div>
+    <div>
+      <span class="eyebrow rv" style="--d:0ms">Small-batch ceramics · Lisbon</span>
+      <h1>
+        <span class="ln"><span style="--d:120ms">Every cup</span></span>
+        <span class="ln"><span style="--d:220ms">is <em>thrown</em> by</span></span>
+        <span class="ln"><span style="--d:320ms">hand.</span></span>
+      </h1>
+      <div class="hero-foot rv" style="--d:500ms">
+        <p>We shape, glaze and fire small batches in a sunlit studio. No two pieces match, and that is the point.</p>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+          <a class="cta" href="#pieces">See the pieces <span aria-hidden="true">→</span></a>
+          <a class="cta ghost" href="#visit">Book a visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Stoneware</span><span>Wood-fired</span><span>Hand-thrown</span><span>Matte glazes</span><span>Made to last</span><span>Stoneware</span><span>Wood-fired</span><span>Hand-thrown</span><span>Matte glazes</span><span>Made to last</span>
+    </div>
+  </div>
+
+  <!-- Pieces -->
+  <section id="pieces" class="wrap">
+    <span class="eyebrow rv">The collection</span>
+    <h2 class="rv" style="--d:80ms">Three quiet <em>forms</em>, made again and again.</h2>
+    <p class="lead rv" style="--d:160ms">Each design is refined over dozens of firings. Small variations in glaze are expected and celebrated.</p>
+    <div class="pieces">
+      <a class="piece rv" href="#visit" style="--d:0ms">
+        <div class="piece-art p1"><div class="vessel"></div></div>
+        <h3>Ember Mug <small>€38</small></h3>
+        <p>Thick walls, a wide lip and a glaze that pools toward the base.</p>
+      </a>
+      <a class="piece rv" href="#visit" style="--d:120ms">
+        <div class="piece-art p2"><div class="vessel"></div></div>
+        <h3>Moss Bud Vase <small>€54</small></h3>
+        <p>Narrow neck for a single stem. Sage glaze over a dark body.</p>
+      </a>
+      <a class="piece rv" href="#visit" style="--d:240ms">
+        <div class="piece-art p3"><div class="vessel"></div></div>
+        <h3>Dune Bowl <small>€72</small></h3>
+        <p>Shallow and wide, made for fruit, bread or a quiet breakfast.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="process">
+    <div class="wrap">
+      <span class="eyebrow rv">Process</span>
+      <h2 class="rv" style="--d:80ms">From <em>clay</em> to kiln in six weeks.</h2>
+      <div class="steps">
+        <div class="step rv" style="--d:0ms"><h3>Wedge &amp; throw</h3><p>Clay is kneaded by hand, then centred and shaped on the wheel.</p></div>
+        <div class="step rv" style="--d:100ms"><h3>Dry slowly</h3><p>Pieces rest for days so the walls dry evenly and do not crack.</p></div>
+        <div class="step rv" style="--d:200ms"><h3>Bisque &amp; glaze</h3><p>A first firing hardens the clay. Glazes are brushed on by hand.</p></div>
+        <div class="step rv" style="--d:300ms"><h3>Wood-fire</h3><p>A final firing of about 1,280°C, tended through a long night.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" class="wrap">
+    <span class="eyebrow rv">Voices</span>
+    <h2 class="rv" style="--d:80ms">What our <em>regulars</em> say.</h2>
+    <div class="voices">
+      <div class="voice-tabs" role="tablist" aria-label="Customer quotes" id="tabs">
+        <button role="tab" aria-selected="true" aria-controls="panel" id="t0" data-i="0">Amara, potter &amp; teacher</button>
+        <button role="tab" aria-selected="false" aria-controls="panel" id="t1" data-i="1" tabindex="-1">Luis, café owner</button>
+        <button role="tab" aria-selected="false" aria-controls="panel" id="t2" data-i="2" tabindex="-1">Hana, weekend regular</button>
+      </div>
+      <div class="voice-panel" id="panel" role="tabpanel" aria-labelledby="t0">
+        <blockquote id="quote">I bought one mug three years ago and now I cannot drink from anything else. It fits my hand perfectly.</blockquote>
+        <cite id="cite">Amara, potter &amp; teacher</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit + signup -->
+  <section id="visit" class="wrap">
+    <div class="visit">
+      <div class="info">
+        <span class="eyebrow rv">Visit the studio</span>
+        <h2 class="rv" style="--d:80ms">Come see the <em>kiln</em> at work.</h2>
+        <dl class="rv" style="--d:160ms">
+          <div><dt>Open</dt><dd>Tue – Sat, 10:00 – 18:00</dd></div>
+          <div><dt>Address</dt><dd>Rua da Cerâmica 12, Lisbon</dd></div>
+          <div><dt>Workshops</dt><dd>Saturday mornings, book ahead</dd></div>
+        </dl>
+      </div>
+
+      <form class="signup rv" id="signup" novalidate style="--d:120ms">
+        <h3 style="font-family:var(--font-serif);font-weight:400;font-size:1.6rem">Join the firing list</h3>
+        <p style="color:var(--muted);font-size:.95rem">Get a note when a new batch comes out of the kiln. About twice a month.</p>
+        <label>Name
+          <input name="name" type="text" autocomplete="name" required>
+          <span class="err" id="e-name"></span>
+        </label>
+        <label>Email
+          <input name="email" type="email" autocomplete="email" required>
+          <span class="err" id="e-email"></span>
+        </label>
+        <label>Favourite piece
+          <select name="piece">
+            <option>Ember Mug</option><option>Moss Bud Vase</option><option>Dune Bowl</option><option>Not sure yet</option>
+          </select>
+        </label>
+        <label class="checkbox"><input type="checkbox" name="consent" required> I agree to receive studio updates. I can unsubscribe any time.</label>
+        <span class="err" id="e-consent"></span>
+        <button class="cta" type="submit" style="justify-self:start">Subscribe</button>
+        <p class="form-status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="logo" style="color:var(--clay)">Kiln <em style="color:var(--accent-2)">&amp;</em> Co.</div>
+        <p>Small-batch stoneware, thrown and fired by hand in Lisbon.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#pieces">Pieces</a><a href="#process">Process</a><a href="#visit">Gift cards</a>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <a href="#visit">Visit</a><a href="#voices">Voices</a><a href="#visit">Contact</a>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Kiln &amp; Co. All rights reserved.</span>
+      <span>Shipping within the EU · Returns in 14 days</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
