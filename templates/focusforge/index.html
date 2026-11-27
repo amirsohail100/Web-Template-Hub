@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOCUSFORGE — 3D Productivity Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<div class="app">
+  <header>
+    <div class="brand">FOCUSFORGE</div>
+    <div class="date" id="date"></div>
+  </header>
+
+  <main class="cols">
+    <!-- Stats -->
+    <section class="panel" aria-label="Today statistics">
+      <h3>TODAY</h3>
+      <div class="stat"><div class="k">SESSIONS</div><div class="v" id="sVal">0</div></div>
+      <div class="stat"><div class="k">FOCUSED (MIN)</div><div class="v" id="mVal">0</div></div>
+      <div class="stat"><div class="k">STREAK (DAYS)</div><div class="v" id="kVal">0</div></div>
+      <div class="chart" id="chart" aria-hidden="true"></div>
+      <div class="chart-l"><span>−6d</span><span>today</span></div>
+    </section>
+
+    <!-- Timer -->
+    <section class="panel timer" aria-label="Focus timer" id="timerPanel">
+      <div class="modes" role="group" aria-label="Mode">
+        <button type="button" data-mode="focus" aria-pressed="true">FOCUS 25</button>
+        <button type="button" data-mode="short" aria-pressed="false">SHORT 5</button>
+        <button type="button" data-mode="long" aria-pressed="false">LONG 15</button>
+      </div>
+      <div class="stage">
+        <div class="stage-inner">
+          <div class="clock" id="clock" role="timer" aria-live="off">25:00</div>
+          <div class="mlabel" id="mlabel">FOCUS</div>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn primary" id="startBtn" type="button">START</button>
+        <button class="btn" id="resetBtn" type="button">RESET</button>
+        <button class="btn ghost" id="skipBtn" type="button">SKIP</button>
+      </div>
+      <div class="hint">SPACE start/pause · R reset · 1 2 3 modes</div>
+    </section>
+
+    <!-- Tasks -->
+    <section class="panel" aria-label="Tasks">
+      <h3>TASKS</h3>
+      <form class="add" id="addForm" autocomplete="off">
+        <input id="taskIn" type="text" maxlength="120" placeholder="Add a task…" aria-label="New task">
+        <button class="btn primary" type="submit">ADD</button>
+      </form>
+      <ul class="tasks" id="list"></ul>
+      <div class="foot">
+        <span id="counts">0 OPEN · 0 DONE</span>
+        <button type="button" id="clearDone">CLEAR DONE</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
