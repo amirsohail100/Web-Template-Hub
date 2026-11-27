@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lumora — Independent Design & Engineering Studio</title>
+<meta name="description" content="Lumora is an independent studio crafting brands, products, and the systems that connect them — bold ideas, shipped with quiet precision." />
+<meta name="theme-color" content="#0a0a0a" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 48 48"><path fill="currentColor" d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9.25"/><path d="M12 2.75c2.6 2.3 4 5.8 4 9.25s-1.4 6.95-4 9.25c-2.6-2.3-4-5.8-4-9.25s1.4-6.95 4-9.25zM2.75 12h18.5"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 4l16 16M20 4 4 20"/></symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/></g><circle cx="12" cy="12" r="3.2" fill="currentColor"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></symbol>
+</svg>
+
+<a href="#main" class="skip">Skip to content</a>
+
+<!-- PageLoader -->
+<div class="loader" id="loader" role="status" aria-label="Loading Lumora">
+  <div class="loader-center" id="loaderCenter">
+    <div class="loader-brand"><svg class="i"><use href="#i-logo"/></svg>Lumora</div>
+    <p class="loader-tag">Bold ideas, shipped with quiet precision.</p>
+  </div>
+  <div class="loader-progress">
+    <div class="track"><div class="fill" id="loaderFill"></div></div>
+    <div class="loader-row"><span>Loading</span><span class="count" id="loaderCount">000</span></div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="shell header-inner">
+    <button class="brand" onclick="scrollToId('home')" aria-label="Lumora home"><svg class="i"><use href="#i-logo"/></svg>Lumora</button>
+    <nav class="nav-main" aria-label="Primary">
+      <button aria-current="page" onclick="scrollToId('home')">Home</button>
+      <button onclick="scrollToId('works')">Work</button>
+      <button onclick="scrollToId('services')">Services <span class="caret">▾</span></button>
+      <button onclick="scrollToId('about')">Studio</button>
+      <button onclick="scrollToId('careers')">Careers</button>
+      <button onclick="openModal()">Contact</button>
+    </nav>
+    <div class="right-tools">
+      <div class="clock" aria-live="off">
+        <span class="lbl">Local time</span>
+        <span class="t" id="clockTime">9:41am</span>
+        <span class="lbl">•</span>
+        <span class="d" id="clockDate">12 March, 2025</span>
+      </div>
+      <button class="menu-btn" onclick="openNav()" aria-label="Open menu"><span><svg class="i"><use href="#i-grid"/></svg><span class="lbl">Menu</span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="liquid" id="liquid">
+    <img id="baseImg" alt="" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/lumora-e8b711fc68/hero/after.jpg">
+    <canvas id="brushCanvas" aria-hidden="true"></canvas>
+  </div>
+  <div class="vignette"></div>
+  <div class="watermark" aria-hidden="true">LUMORA</div>
+
+  <div class="hero-grid">
+    <div class="hero-left">
+      <p class="eyebrow rv" data-rv style="--d:200ms;--dy:10px">Independent Studio</p>
+      <h1 class="h1 lines" data-rv data-lines style="--d:250ms">
+        <span class="ln"><span style="--d:250ms">Bold ideas,</span></span>
+        <span class="ln"><span style="--d:370ms">shipped with</span></span>
+        <span class="ln"><span style="--d:490ms">quiet precision</span></span>
+      </h1>
+      <div class="rating rv" data-rv style="--d:650ms">
+        <span class="stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span>
+        <span>200+ brands shipped</span>
+      </div>
+      <div class="ctas rv" data-rv style="--d:750ms">
+        <button class="pill" onclick="openModal()"><span class="pill-in dark arrow">Let's Talk<span class="pill-badge"><svg class="i"><use href="#i-arrow"/></svg></span></span></button>
+        <button class="pill" onclick="scrollToId('works')"><span class="pill-in outline">View Work</span></button>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="carousel rv" data-rv style="--d:400ms;--dy:16px" id="carousel" role="button" tabindex="0" aria-label="Next highlight">
+        <div class="car-row">
+          <div class="car-tile"><svg class="i"><use href="#i-logo"/></svg></div>
+          <div class="car-panel">
+            <div class="car-slot" id="carSlot">
+              <div class="car-item on"><p class="car-cap">Conversion design</p><p class="car-title">Crafted to convert.</p></div>
+              <div class="car-item"><p class="car-cap">Engineering</p><p class="car-title">Built to scale.</p></div>
+              <div class="car-item"><p class="car-cap">Brand systems</p><p class="car-title">Designed to last.</p></div>
+            </div>
+            <div class="car-foot">
+              <div class="dots" id="carDots"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></div>
+              <div class="car-nav">
+                <button class="prev" id="carPrev" aria-label="Previous"><svg class="i"><use href="#i-arrow"/></svg></button>
+                <button id="carNext" aria-label="Next"><svg class="i"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="partners rv" data-rv style="--d:550ms;--dy:14px">
+        <p class="partners-label">Trusted by</p>
+        <ul>
+          <li><svg class="i"><use href="#i-dot"/></svg>Kaido</li>
+          <li><svg class="i"><use href="#i-dot"/></svg>Northpeak</li>
+          <li><svg class="i"><use href="#i-dot"/></svg>Vellum</li>
+          <li><svg class="i"><use href="#i-dot"/></svg>Orbit</li>
+          <li><svg class="i"><use href="#i-dot"/></svg>Brightline</li>
+          <li><svg class="i"><use href="#i-dot"/></svg>Cobalt</li>
+          <li><svg class="i"><use href="#i-dot"/></svg>Mesa</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="statusbar rv" data-rv style="--d:900ms;--dy:0px;position:relative;z-index:20">
+    <div class="shell statusbar-in">
+      <span>Working since 2014</span>
+      <span class="mid">Remote-first, worldwide</span>
+      <span class="scroll-cue">Scroll to explore <span>↓</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="shell about-grid">
+    <div class="globe-block">
+      <svg class="i globe-bg" aria-hidden="true"><use href="#i-globe"/></svg>
+      <p class="eyebrow rv" data-rv style="position:relative">The Studio</p>
+      <div class="globe-note rv" data-rv style="--d:300ms;--dy:12px;position:absolute">
+        <svg class="i"><use href="#i-globe"/></svg>
+        <span>A distributed team building across every time zone.</span>
+      </div>
+    </div>
+    <div class="statement">
+      <h2 class="words" data-words>We partner with ambitious teams to ship <span class="mut">digital products, brand systems, and the strategy that holds them together.</span></h2>
+      <div class="about-foot rv" data-rv style="--d:200ms;--dy:12px">
+        <div>
+          <p class="lbl">Find us online</p>
+          <div class="socials">
+            <a class="social x" href="#" aria-label="X / Twitter"><svg class="i"><use href="#i-x"/></svg></a>
+            <a class="social other" href="#" aria-label="Behance"><svg class="i"><use href="#i-dot"/></svg></a>
+            <a class="social other" href="#" aria-label="Dribbble"><svg class="i"><use href="#i-dot"/></svg></a>
+          </div>
+        </div>
+        <button class="pill" onclick="scrollToId('about')"><span class="pill-in outline arrow">About Us<span class="pill-badge"><svg class="i"><use href="#i-arrow"/></svg></span></span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Create band -->
+<section class="create" aria-label="We build better">
+  <ul>
+    <li class="rv" data-rv style="--d:0ms;--dy:28px"><div class="tile light">We</div></li>
+    <li class="rv" data-rv style="--d:120ms;--dy:28px"><div class="tile accent">Build</div></li>
+    <li class="rv" data-rv style="--d:240ms;--dy:28px"><div class="tile dark"><svg class="i"><use href="#i-arrow"/></svg></div></li>
+    <li class="rv" data-rv style="--d:360ms;--dy:28px"><div class="tile ghost">Better</div></li>
+  </ul>
+</section>
+
+<!-- Portfolio -->
+<section class="works" id="works">
+  <div class="shell">
+    <div class="center">
+      <p class="eyebrow rv" data-rv>Portfolio</p>
+      <h2 class="h2 lines" data-rv data-lines style="width:fit-content;margin-inline:auto"><span class="ln"><span style="--d:120ms">Selected Work</span></span></h2>
+    </div>
+    <div class="cards">
+      <a class="card rv" data-rv style="--d:0ms;--dy:48px" href="#works"><article>
+        <div class="card-meta"><span>Branding — 2025</span><span class="badge"><svg class="i"><use href="#i-up"/></svg></span></div>
+        <div class="card-mark"><svg class="i"><use href="#i-logo"/></svg><sup>®</sup></div>
+        <div class="card-body"><h3>Aster Labs</h3><p>A complete identity and go-to-market system for a fast-moving research startup.</p>
+          <div class="tags"><span class="tag">Branding</span><span class="tag">Strategy</span><span class="tag">Design</span></div></div>
+      </article></a>
+      <a class="card rv" data-rv style="--d:90ms;--dy:48px" href="#works"><article>
+        <div class="card-meta"><span>Product — 2024</span><span class="badge"><svg class="i"><use href="#i-up"/></svg></span></div>
+        <div class="card-mark"><svg class="i"><use href="#i-logo"/></svg><sup>®</sup></div>
+        <div class="card-body"><h3>Nova Finance</h3><p>A finance platform reimagined — clear data, calm interfaces, and effortless flows.</p>
+          <div class="tags"><span class="tag">Product Design</span><span class="tag">Web App</span><span class="tag">QA</span></div></div>
+      </article></a>
+      <a class="card rv" data-rv style="--d:0ms;--dy:48px" href="#works"><article>
+        <div class="card-meta"><span>Identity — 2023</span><span class="badge"><svg class="i"><use href="#i-up"/></svg></span></div>
+        <div class="card-mark"><svg class="i"><use href="#i-logo"/></svg><sup>®</sup></div>
+        <div class="card-body"><h3>Helio Studio</h3><p>A bold visual identity and art direction system built to scale across every surface.</p>
+          <div class="tags"><span class="tag">Brand Identity</span><span class="tag">Art Direction</span></div></div>
+      </article></a>
+      <a class="card rv" data-rv style="--d:90ms;--dy:48px" href="#works"><article>
+        <div class="card-meta"><span>Mobile — 2023</span><span class="badge"><svg class="i"><use href="#i-up"/></svg></span></div>
+        <div class="card-mark"><svg class="i"><use href="#i-logo"/></svg><sup>®</sup></div>
+        <div class="card-body"><h3>Pulse Health</h3><p>A wellness app grounded in research, shipped end to end from concept to release.</p>
+          <div class="tags"><span class="tag">Mobile App</span><span class="tag">UX Research</span><span class="tag">Development</span></div></div>
+      </article></a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="shell">
+    <p class="eyebrow rv" data-rv>Services</p>
+    <h2 class="h2 lines" data-rv data-lines><span class="ln"><span style="--d:120ms">What we do best</span></span></h2>
+    <ul class="svc">
+      <li class="rv" data-rv style="--d:0ms;--dy:24px"><a href="#services"><span class="n">01</span><h3>Software Development</h3><p>Scalable web &amp; mobile products built to last.</p><span class="go"><svg class="i"><use href="#i-up"/></svg></span></a></li>
+      <li class="rv" data-rv style="--d:80ms;--dy:24px"><a href="#services"><span class="n">02</span><h3>Product Design</h3><p>Interfaces that feel effortless and look sharp.</p><span class="go"><svg class="i"><use href="#i-up"/></svg></span></a></li>
+      <li class="rv" data-rv style="--d:160ms;--dy:24px"><a href="#services"><span class="n">03</span><h3>Quality Assurance</h3><p>Rigorous testing for flawless, confident releases.</p><span class="go"><svg class="i"><use href="#i-up"/></svg></span></a></li>
+      <li class="rv" data-rv style="--d:240ms;--dy:24px"><a href="#services"><span class="n">04</span><h3>Consulting</h3><p>Strategy and direction for ambitious teams.</p><span class="go"><svg class="i"><use href="#i-up"/></svg></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats" id="careers">
+  <div class="shell">
+    <div class="stats-panel rv" data-rv style="--d:0ms;--dy:40px">
+      <p class="eyebrow light">By the numbers</p>
+      <h2 class="h2 md lines" data-rv data-lines style="color:#fff"><span class="ln"><span style="--d:120ms">Proof in the work, not the words.</span></span></h2>
+      <ul class="stat-grid">
+        <li class="rv" data-rv style="--d:0ms;--dy:20px"><div class="stat-num"><span data-count="150">0</span>+</div><p class="stat-label">Projects delivered</p></li>
+        <li class="rv" data-rv style="--d:90ms;--dy:20px"><div class="stat-num"><span data-count="98">0</span>%</div><p class="stat-label">Client retention</p></li>
+        <li class="rv" data-rv style="--d:180ms;--dy:20px"><div class="stat-num"><span data-count="12">0</span></div><p class="stat-label">Years of craft</p></li>
+        <li class="rv" data-rv style="--d:270ms;--dy:20px"><div class="stat-num"><span data-count="40">0</span>+</div><p class="stat-label">Team members</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="shell footer-in">
+    <div class="cta-row">
+      <h2 class="h2 lines" data-rv data-lines><span class="ln"><span style="--d:0ms">Have a project in mind?</span></span><span class="ln"><span style="--d:100ms">Let's get to work.</span></span></h2>
+      <button class="pill" onclick="openModal()"><span class="pill-in light arrow">Start a project<span class="pill-badge"><svg class="i up"><use href="#i-up"/></svg></span></span></button>
+    </div>
+    <div class="cols">
+      <div class="foot-brand">
+        <div class="brand"><svg class="i"><use href="#i-logo"/></svg>Lumora</div>
+        <p>An independent studio crafting brands, products, and the systems that connect them.</p>
+      </div>
+      <div class="col">
+        <p class="col-title">Company</p>
+        <a href="#about">About</a><a href="#careers">Careers</a><a href="#partners">Partners</a><a href="#contact" onclick="event.preventDefault();openModal()">Contact</a>
+      </div>
+      <div class="col">
+        <p class="col-title">Services</p>
+        <a href="#development">Development</a><a href="#design">Design</a><a href="#qa">Quality Assurance</a><a href="#consulting">Consulting</a>
+      </div>
+      <div class="col">
+        <p class="col-title">Social</p>
+        <a href="#">X / Twitter</a><a href="#">Behance</a><a href="#">Dribbble</a><a href="#">LinkedIn</a>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2025 Lumora Studio. All rights reserved.</span>
+      <nav><a href="#privacy">Privacy</a><a href="#terms">Terms</a></nav>
+    </div>
+  </div>
+  <div class="foot-mark" aria-hidden="true">LUMORA</div>
+</footer>
+
+<!-- Nav menu -->
+<div class="navmenu" id="navmenu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="navmenu-top">
+    <div class="brand"><svg class="i"><use href="#i-logo"/></svg>Lumora</div>
+    <button class="close-btn" onclick="closeNav()"><svg class="i"><use href="#i-x"/></svg>Close</button>
+  </div>
+  <div class="shell navmenu-list">
+    <ul>
+      <li><button class="nm-item" data-go="home"><span class="idx">01</span><span class="lab">Home</span></button></li>
+      <li><button class="nm-item" data-go="works"><span class="idx">02</span><span class="lab">Work</span></button></li>
+      <li><button class="nm-item" data-go="services"><span class="idx">03</span><span class="lab">Services</span></button></li>
+      <li><button class="nm-item" data-go="about"><span class="idx">04</span><span class="lab">Studio</span></button></li>
+      <li><button class="nm-item" data-go="careers"><span class="idx">05</span><span class="lab">Careers</span></button></li>
+      <li><button class="nm-item" data-go="contact"><span class="idx">06</span><span class="lab">Contact</span></button></li>
+    </ul>
+  </div>
+  <div class="shell navmenu-bottom">
+    <span>Local time — <span id="navClock">9:41am</span></span>
+    <button onclick="closeNav();openModal()">Start a project →</button>
+  </div>
+</div>
+
+<!-- Request modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel" id="modalPanel">
+    <button class="modal-x" onclick="closeModal()" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="modal-form-wrap" id="formWrap">
+      <div class="modal-head">
+        <span class="kick">Start a project</span>
+        <h2 id="modalTitle">Tell us what you're building.</h2>
+      </div>
+      <form class="form" id="requestForm">
+        <label>Name<input type="text" name="name" required placeholder="Your name"></label>
+        <label>Email<input type="email" name="email" required placeholder="you@company.com"></label>
+        <label>Project<textarea name="project" rows="4" required placeholder="A few words about your project, timeline, and budget."></textarea></label>
+        <div class="form-foot">
+          <small>We reply within one business day.</small>
+          <button class="pill" type="submit"><span class="pill-in dark arrow" id="submitLabel">Send request<span class="pill-badge"><svg class="i up"><use href="#i-up"/></svg></span></span></button>
+        </div>
+      </form>
+    </div>
+    <div class="success" id="success">
+      <div class="badge-ok"><svg class="i"><use href="#i-logo"/></svg></div>
+      <h2>Request received</h2>
+      <p>Thanks for reaching out — we'll get back to you within one business day.</p>
+      <button class="pill" onclick="closeModal()"><span class="pill-in dark">Close</span></button>
+    </div>
+  </div>
+</div>
+
+<script type="importmap">
+{ "imports": { "lenis": "https://unpkg.com/lenis@1.3.23/dist/lenis.mjs" } }
+</script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
