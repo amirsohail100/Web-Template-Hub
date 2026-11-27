@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRAVITY — Digital Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="bg"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<!-- Loader -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="ld ld-status" id="ldStatus">Calibrating gravity field</div>
+  <div class="ld ld-bar"><div class="ld-fill" id="ldFill"></div></div>
+  <div class="ld ld-count" id="ldCount">000%</div>
+</div>
+
+<!-- Header -->
+<header class="top" id="top">
+  <div class="wordmark">GRAVITY</div>
+  <nav class="nav" aria-label="Primary">
+    <a href="#works">Works</a><a href="#services">Services</a><a href="#team">Team</a><a href="#story">Story</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="hdr-right">
+    <button class="glass-btn" id="openDrawer" aria-label="Studio controls">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="21" y1="4" x2="14" y2="4"/><line x1="10" y1="4" x2="3" y2="4"/><line x1="21" y1="12" x2="12" y2="12"/><line x1="8" y1="12" x2="3" y2="12"/><line x1="21" y1="20" x2="16" y2="20"/><line x1="12" y1="20" x2="3" y2="20"/><line x1="14" y1="2" x2="14" y2="6"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="16" y1="18" x2="16" y2="22"/></svg>
+    </button>
+    <a class="contact-pill" href="#contact">Contact us
+      <span class="orb"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- 01 Hero -->
+  <section id="hero" data-scene="hero">
+    <div class="inner row" style="width:100%">
+      <div class="hero-l">
+        <p class="eyebrow hero-fade" data-h="0">[ Digital studio ]</p>
+        <h1 class="hero-title hero-fade" data-h="1">Less noise. More gravity.</h1>
+      </div>
+      <div class="hero-r hero-fade" data-h="2">
+        <p>We design digital experiences that remove distraction and amplify presence.</p>
+        <p class="credit">© 2026 — Independent digital agency</p>
+        <div class="scroll-cue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg><span>Scroll</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Physics -->
+  <section class="sec" id="physics">
+    <div class="inner phys-grid" style="width:100%">
+      <div class="phys-l">
+        <p class="eyebrow rv">[ 02 — Physics ]</p>
+        <h2 class="h-xl rv" style="--rd:.1s">When structure<br>lets go.</h2>
+        <p class="body-p rv" style="--rd:.2s">Keep scrolling and the field surrenders to gravity. Every sphere obeys real simulated physics — mass, momentum, restitution — tumbling down and bouncing off the floor until the energy finally settles.</p>
+      </div>
+      <div class="stat-col rv" style="--rd:.25s">
+        <div class="stat"><div class="stat-in">
+          <div class="stat-hd"><span class="idx">01</span><span class="k">Solver</span><span class="stat-dot"></span></div>
+          <div class="stat-v">Verlet · 4 sub-steps</div><div class="stat-d">Stable stacking at 60fps</div>
+        </div></div>
+        <div class="stat"><div class="stat-in">
+          <div class="stat-hd"><span class="idx">02</span><span class="k">Restitution</span><span class="stat-dot"></span></div>
+          <div class="stat-v">0.65 — bouncy</div><div class="stat-d">Energy lost on every contact</div>
+        </div></div>
+        <div class="stat"><div class="stat-in">
+          <div class="stat-hd"><span class="idx">03</span><span class="k">Bodies</span><span class="stat-dot"></span></div>
+          <div class="stat-v">Real-time GPU</div><div class="stat-d">No pre-baked animation</div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Shape -->
+  <section id="shape">
+    <div class="inner top" style="width:100%">
+      <p class="eyebrow rv">[ 03 — Form ]</p>
+      <h2 class="h-xl rv" style="--rd:.1s">Chaos, then form.</h2>
+    </div>
+    <div class="inner shape-b rv" style="--rd:.15s">
+      <p class="body-p">Out of free-fall, the field reassembles — every bubble finding its place in a single shape. Move your cursor through it and watch the order ripple, scatter, and recover.</p>
+      <div class="pill-hint rv" style="--rd:.28s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.07 17 2.51-7.39L21 11.07z"/></svg>Swipe through it</div>
+    </div>
+  </section>
+
+  <!-- 04 Release -->
+  <section id="release">
+    <div class="inner">
+      <p class="eyebrow rv">[ 04 — Release ]</p>
+      <h2 class="h-xl rv" style="--rd:.12s">And then,<br>weightless.</h2>
+      <p class="body-p rv" style="--rd:.24s">The whole field lifts off the screen and rushes past you — every sphere accelerating into the lens until nothing remains but light. Less noise.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="glow1"></div><div class="glow2"></div>
+  <div class="ticker"><div class="ticker-track" id="tickerTrack"></div></div>
+  <div class="foot-body">
+    <div class="rv">
+      <p class="lbl-w">[ Let's collaborate ]</p>
+      <h3 class="cta-h" style="margin-top:20px">Have an idea<br>with real weight?</h3>
+      <a class="mail" href="mailto:hello@gravity.studio">hello@gravity.studio
+        <span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+    </div>
+    <div class="links rv" style="--rd:.08s">
+      <div><p class="lbl-w">Studio</p><ul><li><a href="#works">Works<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#services">Services<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#process">Process<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#careers">Careers<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li></ul></div>
+      <div><p class="lbl-w">Company</p><ul><li><a href="#story">Story<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#team">Team<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#journal">Journal<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#contact">Contact<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li></ul></div>
+      <div><p class="lbl-w">Social</p><ul><li><a href="#">Twitter<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#">Instagram<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#">LinkedIn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li><li><a href="#">Dribbble<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></li></ul></div>
+    </div>
+  </div>
+  <div class="foot-body" style="padding-top:0">
+    <div class="foot-bar" style="grid-column:1/-1">
+      <div class="foot-l"><span class="wordmark">GRAVITY</span><span class="dot"></span><span class="copy">© 2026 Digital Studio — All rights reserved.</span></div>
+      <div class="soc">
+        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Studio controls">
+  <div class="dr-hd">
+    <div class="dr-title"><svg viewBox="0 0 24 24"><line x1="21" y1="4" x2="14" y2="4"/><line x1="10" y1="4" x2="3" y2="4"/><line x1="21" y1="12" x2="12" y2="12"/><line x1="8" y1="12" x2="3" y2="12"/><line x1="21" y1="20" x2="16" y2="20"/><line x1="12" y1="20" x2="3" y2="20"/></svg>Studio Controls</div>
+    <button class="dr-x" id="closeDrawer" aria-label="Close"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  </div>
+  <p class="dr-note">Set the hero sphere palette. As you scroll, the scene morphs to volt-lime, then rose-pink as the heart assembles.</p>
+  <div>
+    <div class="dr-sec-t"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Hero Palette Shaders</div>
+    <div class="themes" id="themes" style="margin-top:12px"></div>
+  </div>
+  <div class="dr-foot">
+    <div class="meta"><span>Render engine</span><span>Three.js WebGL</span></div>
+    <div class="meta"><span>Dynamics solver</span><span>3D collision Verlet</span></div>
+    <button class="reset" id="resetBtn"><svg viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>Reset Defaults</button>
+  </div>
+</aside>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
