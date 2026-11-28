@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERLOAD — Reactor Core</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="lbl">CHARGING CORE</div>
+  <div class="bar"><div class="fill" id="lfill"></div></div>
+  <div class="count" id="lcount">000%</div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header>
+  <div class="brand">OVERLOAD</div>
+  <div class="status" id="status">CORE: STABLE</div>
+</header>
+
+<main>
+  <section class="hero" id="s0">
+    <div class="hero-inner">
+      <div class="mono">[ Reactor class 9 · Live ]</div>
+      <h1 class="display">OVERLOAD</h1>
+      <p>Clean power is a lie. We run the hot stuff.</p>
+    </div>
+    <div class="cue">SCROLL TO OVERCHARGE</div>
+  </section>
+
+  <section class="right" id="s1">
+    <div class="block rv" data-rv>
+      <div class="mono">[ 01 · Charge ]</div>
+      <h2 class="display">Three stages.<br>One core.</h2>
+      <div class="stats">
+        <div class="stat rv" data-rv style="--d:120ms"><b>01 · OUTPUT</b> · 4.2 GW sustained</div>
+        <div class="stat rv" data-rv style="--d:240ms"><b>02 · TEMP</b> · 18,400 K core</div>
+        <div class="stat rv" data-rv style="--d:360ms"><b>03 · SHARDS</b> · 4,000 live fragments</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="left" id="s2">
+    <div class="block rv" data-rv>
+      <div class="mono">[ 02 · Unstable ]</div>
+      <h2 class="display">Containment<br>is optional.</h2>
+      <p class="lead">Every shard obeys real gravity wells. Drag your cursor through the field and watch the core strain against you.</p>
+      <div class="readout" id="well">WELL FORCE: 0.00</div>
+    </div>
+  </section>
+
+  <section class="center" id="s3">
+    <div class="block rv" data-rv>
+      <div class="mono">[ 03 · Rupture ]</div>
+      <h2 class="display">Detonate.</h2>
+      <button class="detonate" id="boom" type="button">DETONATE</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>OVERLOAD ENERGY · HAZARD LEVEL: MAXIMUM</span>
+  <span>© 2026</span>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
