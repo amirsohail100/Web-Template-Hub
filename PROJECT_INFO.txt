@@ -1,0 +1,116 @@
+=====================================================================
+PROJECT NAME
+=====================================================================
+WebTemplateHub
+
+=====================================================================
+REPOSITORY NAME
+=====================================================================
+web-template-hub
+
+=====================================================================
+DESCRIPTION
+=====================================================================
+WebTemplateHub is a collection of ready-to-use website templates.
+Every template lives in its own subfolder inside /templates and is
+split into three clean files: index.html (structure), style.css
+(design) and script.js (behaviour). Users can pick any template,
+copy its folder and customise it for their own site.
+
+Included templates (13 single-page templates + 1 multi-file project):
+ascend, flowstate, focusforge, gravity, kilnco, laocoon, loopstack,
+lumora, marcus-vane, orbit, orion-hologram, overload, soda
++ kimi-site (already structured with css/ and js/ modules).
+
+=====================================================================
+MESSAGE (short GitHub "About" text / first commit message)
+=====================================================================
+Short About text:
+  Ready-to-use website templates, each split into HTML, CSS and JS.
+
+Initial commit message:
+  feat: add WebTemplateHub with 14 website templates (HTML/CSS/JS split)
+
+=====================================================================
+FOLDER STRUCTURE
+=====================================================================
+web-template-hub/
+|-- PROJECT_INFO.txt
+`-- templates/
+    |-- <template-name>/
+    |   |-- index.html
+    |   |-- style.css
+    |   `-- script.js
+    `-- kimi-site/          (already modular: css/ + js/*.js)
+
+NOTES
+- Templates using ES modules / importmap (most of them) must be opened
+  through a local server (e.g. `npx serve` or VS Code Live Server);
+  double-clicking index.html (file://) is blocked by browsers for
+  module scripts.
+- Fonts / three.js / GSAP load from CDNs, so internet is required.
+
+=====================================================================
+GIT COMMANDS  (copy this whole block and paste in terminal)
+Run from the project root (web-template-hub/). One add + one commit
+per file.
+=====================================================================
+git init
+git branch -M main
+
+git add templates/ascend/index.html && git commit -m "feat(ascend): add Ascend template HTML structure"
+git add templates/ascend/style.css && git commit -m "style(ascend): add Ascend template styles"
+git add templates/ascend/script.js && git commit -m "feat(ascend): add Ascend template JavaScript"
+git add templates/flowstate/index.html && git commit -m "feat(flowstate): add FlowState template HTML structure"
+git add templates/flowstate/style.css && git commit -m "style(flowstate): add FlowState template styles"
+git add templates/flowstate/script.js && git commit -m "feat(flowstate): add FlowState template JavaScript"
+git add templates/focusforge/index.html && git commit -m "feat(focusforge): add FocusForge template HTML structure"
+git add templates/focusforge/style.css && git commit -m "style(focusforge): add FocusForge template styles"
+git add templates/focusforge/script.js && git commit -m "feat(focusforge): add FocusForge template JavaScript"
+git add templates/gravity/index.html && git commit -m "feat(gravity): add Gravity template HTML structure"
+git add templates/gravity/style.css && git commit -m "style(gravity): add Gravity template styles"
+git add templates/gravity/script.js && git commit -m "feat(gravity): add Gravity template JavaScript"
+git add templates/kilnco/index.html && git commit -m "feat(kilnco): add Kiln & Co. template HTML structure"
+git add templates/kilnco/style.css && git commit -m "style(kilnco): add Kiln & Co. template styles"
+git add templates/kilnco/script.js && git commit -m "feat(kilnco): add Kiln & Co. template JavaScript"
+git add templates/laocoon/index.html && git commit -m "feat(laocoon): add Laocoon template HTML structure"
+git add templates/laocoon/style.css && git commit -m "style(laocoon): add Laocoon template styles"
+git add templates/laocoon/script.js && git commit -m "feat(laocoon): add Laocoon template JavaScript"
+git add templates/loopstack/index.html && git commit -m "feat(loopstack): add LoopStack template HTML structure"
+git add templates/loopstack/style.css && git commit -m "style(loopstack): add LoopStack template styles"
+git add templates/loopstack/script.js && git commit -m "feat(loopstack): add LoopStack template JavaScript"
+git add templates/lumora/index.html && git commit -m "feat(lumora): add Lumora template HTML structure"
+git add templates/lumora/style.css && git commit -m "style(lumora): add Lumora template styles"
+git add templates/lumora/script.js && git commit -m "feat(lumora): add Lumora template JavaScript"
+git add templates/marcus-vane/index.html && git commit -m "feat(marcus-vane): add Marcus Vane template HTML structure"
+git add templates/marcus-vane/style.css && git commit -m "style(marcus-vane): add Marcus Vane template styles"
+git add templates/marcus-vane/script.js && git commit -m "feat(marcus-vane): add Marcus Vane template JavaScript"
+git add templates/orbit/index.html && git commit -m "feat(orbit): add Orbit template HTML structure"
+git add templates/orbit/style.css && git commit -m "style(orbit): add Orbit template styles"
+git add templates/orbit/script.js && git commit -m "feat(orbit): add Orbit template JavaScript"
+git add templates/orion-hologram/index.html && git commit -m "feat(orion-hologram): add Orion Hologram template HTML structure"
+git add templates/orion-hologram/style.css && git commit -m "style(orion-hologram): add Orion Hologram template styles"
+git add templates/orion-hologram/script.js && git commit -m "feat(orion-hologram): add Orion Hologram template JavaScript"
+git add templates/overload/index.html && git commit -m "feat(overload): add Overload template HTML structure"
+git add templates/overload/style.css && git commit -m "style(overload): add Overload template styles"
+git add templates/overload/script.js && git commit -m "feat(overload): add Overload template JavaScript"
+git add templates/soda/index.html && git commit -m "feat(soda): add Soda template HTML structure"
+git add templates/soda/style.css && git commit -m "style(soda): add Soda template styles"
+git add templates/soda/script.js && git commit -m "feat(soda): add Soda template JavaScript"
+git add templates/kimi-site/README.md && git commit -m "docs(kimi-site): add README.md"
+git add templates/kimi-site/css/site.css && git commit -m "style(kimi-site): add site.css"
+git add templates/kimi-site/index.html && git commit -m "feat(kimi-site): add index.html"
+git add templates/kimi-site/js/circuit.js && git commit -m "feat(kimi-site): add circuit.js"
+git add templates/kimi-site/js/config.js && git commit -m "feat(kimi-site): add config.js"
+git add templates/kimi-site/js/footer.js && git commit -m "feat(kimi-site): add footer.js"
+git add templates/kimi-site/js/hero-scene.js && git commit -m "feat(kimi-site): add hero-scene.js"
+git add templates/kimi-site/js/main.js && git commit -m "feat(kimi-site): add main.js"
+git add templates/kimi-site/js/motion.js && git commit -m "feat(kimi-site): add motion.js"
+git add templates/kimi-site/js/paddock.js && git commit -m "feat(kimi-site): add paddock.js"
+git add templates/kimi-site/js/season.js && git commit -m "feat(kimi-site): add season.js"
+git add templates/kimi-site/js/ticker.js && git commit -m "feat(kimi-site): add ticker.js"
+git add templates/kimi-site/js/timeline.js && git commit -m "feat(kimi-site): add timeline.js"
+git add PROJECT_INFO.txt && git commit -m "docs: add project info and git workflow notes"
+
+git remote add origin https://github.com/<your-username>/web-template-hub.git
+git push -u origin main
