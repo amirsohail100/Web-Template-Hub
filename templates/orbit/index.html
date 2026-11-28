@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORBIT — Productivity Command Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<div class="app">
+  <aside>
+    <div class="brand">ORBIT</div>
+    <button class="nav-btn" data-view="dash" aria-current="page">Dashboard <kbd>1</kbd></button>
+    <button class="nav-btn" data-view="tasks" aria-current="false">Tasks <kbd>2</kbd></button>
+    <button class="nav-btn" data-view="focus" aria-current="false">Focus <kbd>3</kbd></button>
+    <button class="nav-btn" data-view="goals" aria-current="false">Goals <kbd>4</kbd></button>
+    <button class="nav-btn" data-view="habits" aria-current="false">Habits <kbd>5</kbd></button>
+    <button class="nav-btn" data-view="insights" aria-current="false">Insights <kbd>6</kbd></button>
+    <button class="nav-btn" data-view="settings" aria-current="false">Settings <kbd>7</kbd></button>
+    <button class="search-btn" id="openPal" type="button"><span>Search</span><kbd class="mono">Ctrl K</kbd></button>
+  </aside>
+
+  <main>
+    <div class="top">
+      <div>
+        <h1 id="vTitle">Dashboard</h1>
+        <div class="date" id="vDate"></div>
+      </div>
+      <button class="btn primary" id="newTask" type="button">+ New task</button>
+    </div>
+
+    <div class="view-wrap">
+      <!-- DASHBOARD -->
+      <section class="view on" data-view="dash" data-title="Dashboard">
+        <div class="dash">
+          <div class="panel">
+            <h3>TODAY</h3>
+            <div class="stats2">
+              <div class="stat"><div class="k">OPEN</div><div class="v" id="kOpen">0</div></div>
+              <div class="stat"><div class="k">DONE TODAY</div><div class="v" id="kDone">0</div></div>
+              <div class="stat"><div class="k">FOCUS MIN</div><div class="v" id="kFocus">0</div></div>
+              <div class="stat"><div class="k">HABITS</div><div class="v" id="kHab">0/0</div></div>
+            </div>
+          </div>
+          <div class="center" id="orbArea">
+            <div class="caption">CLICK AN ORB TO EDIT · HOVER TO INSPECT</div>
+          </div>
+          <div class="panel" style="display:flex;flex-direction:column">
+            <h3>NEXT UP</h3>
+            <ul class="next" id="nextList"></ul>
+            <div style="margin-top:auto;display:grid;gap:8px">
+              <input type="text" id="quickAdd" maxlength="120" placeholder="Add a task and press Enter" aria-label="Quick add task">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TASKS -->
+      <section class="view" data-view="tasks" data-title="Tasks">
+        <div class="kbar">
+          <select id="projFilter" aria-label="Filter by project"></select>
+          <span class="muted" style="font-size:12px">Drag cards between columns, or use ◀ ▶</span>
+        </div>
+        <div class="board">
+          <div class="col" data-status="todo"><h3>TO DO <span class="cnt"></span></h3><div class="list"></div></div>
+          <div class="col" data-status="doing"><h3>DOING <span class="cnt"></span></h3><div class="list"></div></div>
+          <div class="col" data-status="done"><h3>DONE <span class="cnt"></span></h3><div class="list"></div></div>
+        </div>
+      </section>
+
+      <!-- FOCUS -->
+      <section class="view" data-view="focus" data-title="Focus">
+        <div class="focus">
+          <div class="modes" role="group" aria-label="Mode">
+            <button type="button" data-mode="focus" aria-pressed="true">FOCUS</button>
+            <button type="button" data-mode="short" aria-pressed="false">SHORT BREAK</button>
+            <button type="button" data-mode="long" aria-pressed="false">LONG BREAK</button>
+          </div>
+          <label class="f" style="width:min(360px,90%);z-index:2">Working on
+            <select id="focusTask"></select>
+          </label>
+          <div class="stageins"><div class="clock" id="clock">25:00</div><div class="flabel" id="flabel">FOCUS</div></div>
+          <div class="ctrl">
+            <button class="btn primary" id="startBtn" type="button">START</button>
+            <button class="btn" id="resetBtn" type="button">RESET</button>
+            <button class="btn" id="skipBtn" type="button">SKIP</button>
+          </div>
+          <div class="sessions" id="sessList"></div>
+          <div class="hint">SPACE start/pause · R reset</div>
+        </div>
+      </section>
+
+      <!-- GOALS -->
+      <section class="view" data-view="goals" data-title="Goals">
+        <form class="gform panel" id="goalForm" autocomplete="off">
+          <label class="f">Goal<input type="text" id="gTitle" maxlength="120" placeholder="e.g. Read 12 books" required></label>
+          <label class="f">Target<input type="number" id="gTarget" min="1" max="100000" value="10" required></label>
+          <label class="f">Unit<input type="text" id="gUnit" maxlength="20" placeholder="books" value="items"></label>
+          <button class="btn primary" type="submit">Add goal</button>
+        </form>
+        <div class="goals" id="goalList"></div>
+      </section>
+
+      <!-- HABITS -->
+      <section class="view" data-view="habits" data-title="Habits">
+        <form class="hform" id="habitForm" autocomplete="off">
+          <input type="text" id="hName" maxlength="60" placeholder="New habit, e.g. Stretch" required>
+          <button class="btn primary" type="submit">Add habit</button>
+        </form>
+        <div class="panel" style="overflow:auto"><table id="habitTable"></table></div>
+      </section>
+
+      <!-- INSIGHTS -->
+      <section class="view" data-view="insights" data-title="Insights">
+        <div class="ins" id="insCards"></div>
+        <div class="panel">
+          <h3>FOCUS MINUTES · LAST 7 DAYS</h3>
+          <div class="chart" id="chart"></div>
+        </div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="view" data-view="settings" data-title="Settings">
+        <div class="set">
+          <div class="panel">
+            <h3>TIMER</h3>
+            <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px">
+              <label class="f">Focus<input type="number" id="sFocus" min="1" max="120"></label>
+              <label class="f">Short<input type="number" id="sShort" min="1" max="120"></label>
+              <label class="f">Long<input type="number" id="sLong" min="1" max="120"></label>
+            </div>
+            <label class="f" style="margin-top:14px;display:flex;align-items:center;gap:10px"><input type="checkbox" id="sSound" style="width:auto"> Sound on completion</label>
+          </div>
+          <div class="panel">
+            <h3>ACCENT</h3>
+            <div class="sw" id="swatches"></div>
+          </div>
+          <div class="panel" style="grid-column:1/-1">
+            <h3>PROJECTS</h3>
+            <div class="projs" id="projList"></div>
+            <div class="row"><input type="text" id="pName" maxlength="30" placeholder="New project name"><button class="btn" id="pAdd" type="button">Add project</button></div>
+          </div>
+          <div class="panel" style="grid-column:1/-1">
+            <h3>DATA</h3>
+            <div class="row" style="flex-wrap:wrap">
+              <button class="btn" id="exportBtn" type="button">Export JSON</button>
+              <label class="btn" style="cursor:pointer">Import JSON<input type="file" id="importFile" accept="application/json" hidden></label>
+              <button class="btn" id="sampleBtn" type="button">Load sample data</button>
+              <button class="btn danger" id="resetAll" type="button">Reset everything</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<!-- Editor modal -->
+<div class="overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <form class="modal" id="taskForm" autocomplete="off">
+    <h2 id="mTitle">New task</h2>
+    <label class="f">Title<input type="text" id="tTitle" maxlength="120" required></label>
+    <div class="g2">
+      <label class="f">Project<select id="tProj"></select></label>
+      <label class="f">Priority<select id="tPrio"><option value="3">High</option><option value="2" selected>Medium</option><option value="1">Low</option></select></label>
+      <label class="f">Status<select id="tStatus"><option value="todo">To do</option><option value="doing">Doing</option><option value="done">Done</option></select></label>
+      <label class="f">Due<input type="date" id="tDue"></label>
+      <label class="f">Estimate (min)<input type="number" id="tEst" min="0" max="2000" value="0"></label>
+    </div>
+    <div class="acts">
+      <button class="btn danger" id="tDel" type="button">Delete</button>
+      <div class="r"><button class="btn" id="tCancel" type="button">Cancel</button><button class="btn primary" type="submit">Save</button></div>
+    </div>
+  </form>
+</div>
+
+<!-- Command palette -->
+<div class="overlay" id="pal" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="palette">
+    <input type="text" id="palIn" placeholder="Type a command or a task…" aria-label="Command">
+    <ul id="palList" role="listbox"></ul>
+  </div>
+</div>
+
+<div class="tooltip" id="tip" role="tooltip"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
