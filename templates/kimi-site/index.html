@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kimi Antonelli — GRIDO1 Racing Systems</title>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.0/examples/jsm/",
+    "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.mjs"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<div class="banner" id="banner" hidden></div>
+
+<!-- Loading veil -->
+<div class="veil" data-veil role="status" aria-label="Loading Grido1 Racing Systems">
+  <div class="veil-content" data-veil-content>
+    <div class="helmet-box">
+      <div class="helmet-shell"></div>
+      <div class="helmet-fill" data-helmet-fill></div>
+    </div>
+    <p class="veil-name">kimi antonelli</p>
+  </div>
+  <div class="veil-meter"><div class="veil-meter-fill" data-meter-fill></div></div>
+</div>
+
+<!-- Menu sheet -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="sheet-top">
+    <img src="" data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/grido1-logo.webp" alt="Grido1 Racing Systems" class="sheet-logo" data-close-sheet>
+    <button class="sheet-close" data-close-sheet aria-label="Close menu"><span></span><span></span></button>
+  </div>
+  <nav class="sheet-nav">
+    <a href="/driver" class="sheet-link" data-sheet-item>Driver</a>
+    <a href="/season" class="sheet-link" data-sheet-item>Season</a>
+    <a href="/journal" class="sheet-link" data-sheet-item>Journal</a>
+    <a href="/next-race" class="sheet-link" data-sheet-item>Next race</a>
+    <a href="/store" class="sheet-link" data-sheet-item>Store</a>
+    <a href="/garage" class="sheet-link" data-sheet-item>Garage</a>
+  </nav>
+</div>
+
+<div class="stack" id="stack">
+
+  <!-- 1. HERO -->
+  <div class="layer layer-hero" data-layer>
+    <div class="layer-inner" data-inner>
+      <section class="hero" data-hero>
+        <canvas class="hero-canvas" data-hero-canvas aria-hidden="true"></canvas>
+        <div class="hero-fallback" data-hero-fallback aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <header class="masthead">
+            <a href="/" aria-label="Grido1 Racing Systems" class="logo"><img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/grido1-logo.webp" alt="" width="424" height="97"></a>
+            <nav class="nav-main" aria-label="Primary">
+              <ul>
+                <li><a href="/driver">Driver</a></li>
+                <li><a href="/season">Season</a></li>
+                <li><a href="/journal">Journal</a></li>
+                <li><a href="/next-race">Next race</a></li>
+                <li><a href="/store">Store</a></li>
+              </ul>
+            </nav>
+            <a href="/garage" class="garage"><span aria-hidden="true">[ </span>Garage<span aria-hidden="true"> → ]</span></a>
+            <button class="burger" data-open-sheet aria-label="Open menu"><span></span><span></span></button>
+          </header>
+
+          <div class="hero-body" data-hero-body>
+            <div class="identity">
+              <p class="driver-id" data-enter="fade">driver_012</p>
+              <h1 class="hero-name" data-reveal="word">kimi antonelli</h1>
+              <ul class="meta">
+                <li data-enter="rise" data-index="0"><img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/flag-italy.webp" alt="Italy" width="18" height="12">Italy</li>
+                <li data-enter="rise" data-index="1"><img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/icon-rookie.svg" alt="" width="16" height="16">rookie season_2026</li>
+                <li data-enter="rise" data-index="2"><img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/mercedes-logo.webp" alt="" width="14" height="14">Mercedes-AMG F1 Team</li>
+              </ul>
+            </div>
+
+            <div class="panels" data-hero-panels data-enter="rise" data-delay="900">
+              <div class="panel">
+                <i class="bracket"></i><i class="bracket"></i><i class="bracket"></i><i class="bracket"></i>
+                <p class="eyebrow">next race</p>
+                <div class="next-row">
+                  <dl class="next-list">
+                    <dt>belgian gp</dt>
+                    <dd>spa-francorchamps</dd>
+                    <dd><time datetime="2026-07-27">27 jul 2026</time></dd>
+                  </dl>
+                  <img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/circuit-spa.webp" alt="Spa-Francorchamps circuit layout" width="312" height="199" class="circuit-map">
+                </div>
+              </div>
+              <div class="panel">
+                <i class="bracket"></i><i class="bracket"></i><i class="bracket"></i><i class="bracket"></i>
+                <p class="eyebrow">season stats</p>
+                <dl class="stats" data-hero-stats>
+                  <div><dt>Races</dt><dd data-reveal="letter">12</dd></div>
+                  <div><dt>Podiums</dt><dd data-reveal="letter">3</dd></div>
+                  <div><dt>Points</dt><dd data-reveal="letter">118</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="actions" data-enter="rise" data-delay="1500">
+              <a href="/trailer" class="trailer">
+                <img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/hero/ui/play-button.svg" alt="" width="32" height="32">
+                <span><span class="trailer-label">watch trailer</span><span class="muted">01:26</span></span>
+              </a>
+              <a href="/driver/kimi-antonelli" class="cta cta-profile">
+                <svg viewBox="0 0 220 50" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="cta-body" d="M220 42L212.932 50H0V0H220V42Z"/>
+                  <path class="cta-flood" d="M220 42L212.932 50H0V0H220V42Z"/>
+                  <path class="cta-ring" d="M220 42L212.932 50H0V0H220V42Z"/>
+                  <path class="cta-brackets" d="M205 49.5H213L219.5 42V36 M212 0.5H219.5V7 M8 0.5H0.5V7 M7.5 49.5H0.5V42.5"/>
+                </svg>
+                <span class="cta-label">view profile</span>
+                <svg class="cta-arrow" viewBox="0 0 13.7071 10.7071" aria-hidden="true"><path d="M0 5.35355H13M8 10.3536L13 5.35355L8 0.353553"/></svg>
+              </a>
+              <ul class="socials">
+                <li><a href="https://instagram.com">inst</a></li>
+                <li><a href="https://x.com">x</a></li>
+                <li><a href="https://youtube.com">youtube</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="shade" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- 2. THE SEASON SO FAR -->
+  <div class="layer layer-season" data-layer>
+    <div class="layer-inner" data-inner>
+      <section class="season" data-season>
+        <div class="season-stage" data-season-stage>
+          <div class="season-map" data-season-map>
+            <canvas class="halftone" data-halftone aria-hidden="true"></canvas>
+            <svg class="map-svg" viewBox="0 0 2560 1440" aria-hidden="true">
+              <g class="grid">
+                <line x1="645.31" y1="-4000" x2="645.31" y2="5440" data-axis="0"/>
+                <line x1="1276.96" y1="-4000" x2="1276.96" y2="5440" data-axis="1"/>
+                <line x1="1908.61" y1="-4000" x2="1908.61" y2="5440" data-axis="2"/>
+                <line x1="-4000" y1="697.98" x2="6560" y2="697.98" data-axis="3"/>
+              </g>
+              <circle cx="1278.48" cy="699.5" r="69.85" class="ring"/>
+              <circle cx="1278.48" cy="699.5" r="356.06" class="ring ghost"/>
+              <circle cx="1278.48" cy="699.5" r="442.61" class="ring ghost"/>
+              <circle cx="1278.48" cy="699.5" r="10.63" class="hub-dot"/>
+              <circle cx="1278.48" cy="699.5" r="10.63" class="ping" data-ping/>
+              <g class="marks">
+                <rect x="65.29" y="76.96" width="16.7" height="16.7"/>
+                <rect x="2471.93" y="76.96" width="16.7" height="16.7"/>
+                <rect x="65.29" y="931.81" width="16.7" height="16.7"/>
+                <rect x="2471.93" y="931.81" width="16.7" height="16.7"/>
+                <rect x="65.29" y="1343.3" width="16.7" height="16.7"/>
+                <rect x="1155.49" y="1343.3" width="16.7" height="16.7"/>
+                <rect x="1384.77" y="1343.3" width="16.7" height="16.7"/>
+              </g>
+            </svg>
+            <canvas class="trace" data-trace aria-hidden="true"></canvas>
+          </div>
+        </div>
+        <div class="chequer" data-chequer aria-hidden="true"><canvas data-chequer-canvas></canvas></div>
+
+        <div class="season-copy">
+          <div class="season-head">
+            <h2 class="season-title" data-reveal="word">the season<br>so far<span class="fullstop">.</span></h2>
+            <span class="season-rule" data-rule></span>
+            <p class="season-intro" data-reveal="word" data-stagger="34">Every race is a step forward. Here's how the season is shaping up.</p>
+          </div>
+          <div class="standings" data-standings>
+            <div class="badge">
+              <svg viewBox="0 0 37 23" class="globe" aria-hidden="true">
+                <ellipse cx="18.5" cy="11.5" rx="18" ry="11"/>
+                <line x1="0.5" y1="11.5" x2="36.5" y2="11.5"/>
+                <ellipse cx="18.5" cy="11.5" rx="18" ry="11" data-meridian/>
+              </svg>
+              <span class="badge-text"><span data-reveal="letter">F1</span> <span class="accent" data-reveal="letter">/ 2026</span></span>
+            </div>
+            <dl class="standing-stats">
+              <div><dt>P1</dt><dd>in the championship</dd></div>
+              <div><dt>6</dt><dd>wins</dd></div>
+              <div><dt>9</dt><dd>podiums.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <div class="shade" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- 3. FROM KARTS TO F1 -->
+  <div class="layer layer-timeline" data-layer>
+    <section class="timeline" data-timeline>
+      <h2 class="timeline-head" data-head>
+        <span data-reveal="word" data-stagger="130" data-trigger="view">from karts</span>
+        <span data-reveal="word" data-stagger="130" data-trigger="view">to f1<span class="fullstop">.</span></span>
+      </h2>
+      <div class="rail" data-rail aria-hidden="true">
+        <svg viewBox="0 0 16 2000" preserveAspectRatio="none" data-rail-svg>
+          <line x1="8" y1="0" x2="8" y2="98" class="rail-line"/>
+          <line x1="8" y1="102" x2="8" y2="2000" class="rail-line dashed"/>
+          <rect x="7.5" y="0" width="1" height="0" class="rail-progress" data-rail-progress/>
+          <rect x="0" y="0" width="9" height="9" class="rail-mark" data-rail-mark/>
+        </svg>
+      </div>
+      <div class="rows" data-rows></div>
+    </section>
+  </div>
+</div>
+
+<!-- 4. FROM THE PADDOCK -->
+<section class="paddock" data-paddock>
+  <canvas class="paddock-contours" data-paddock-contours aria-hidden="true"></canvas>
+  <div class="paddock-band" aria-hidden="true"></div>
+  <div class="paddock-figure" data-paddock-figure>
+    <img data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/paddock/portrait.webp" alt="Kimi Antonelli in the paddock">
+  </div>
+  <div class="paddock-fade" aria-hidden="true"></div>
+
+  <h2 class="paddock-head">
+    <span data-reveal="word" data-stagger="130" data-trigger="view">from the</span>
+    <span data-reveal="word" data-stagger="130" data-trigger="view">paddock<span class="accent fullstop">.</span></span>
+  </h2>
+
+  <div class="paddock-intro">
+    <p data-reveal="word" data-stagger="30" data-trigger="view">A composed drive through a difficult weekend secured another podium — and kept Kimi at the top of the championship.</p>
+    <a href="/stories/hungarian-gp" class="cta cta-story" data-enter="rise" data-delay="260" data-trigger="view">
+      <svg viewBox="0 0 217 50" preserveAspectRatio="none" aria-hidden="true">
+        <path class="cta-body dark" d="M0.5 0.5H216.5V42L209 49.5H0.5Z"/>
+        <path class="cta-flood" d="M0.5 0.5H216.5V42L209 49.5H0.5Z"/>
+      </svg>
+      <span class="cta-label">read story</span>
+      <svg class="cta-arrow" viewBox="0 0 13.7071 10.7071" aria-hidden="true"><path d="M0 5.35355H13M8 10.3536L13 5.35355L8 0.353553"/></svg>
+    </a>
+  </div>
+
+  <div class="panel meet" data-enter="fade" data-delay="320" data-trigger="view">
+    <i class="bracket"></i><i class="bracket"></i><i class="bracket"></i><i class="bracket"></i>
+    <p><b>hungarian gp</b><br>silverstone<br>july 12, 2026</p>
+  </div>
+
+  <div class="panel stats-panel" data-enter="fade" data-delay="460" data-trigger="view">
+    <i class="bracket"></i><i class="bracket"></i><i class="bracket"></i><i class="bracket"></i>
+    <dl>
+      <div class="stat-row"><img src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/paddock/icon-flag.svg" alt="" width="31" height="31"><div><dt>last result</dt><dd>P4</dd></div></div>
+      <div class="stat-row"><img src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/paddock/icon-bars.svg" alt="" width="31" height="31"><div><dt>points gained</dt><dd>+12</dd></div></div>
+      <div class="stat-row"><img src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/paddock/icon-trophy.svg" alt="" width="31" height="31"><div><dt>championship</dt><dd>P1</dd></div></div>
+      <div class="stat-row"><img src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/paddock/icon-gauge.svg" alt="" width="31" height="31"><div><dt>points</dt><dd>118</dd></div></div>
+    </dl>
+  </div>
+
+  <div class="calendar" data-calendar>
+    <svg class="cal-links" aria-hidden="true" data-cal-links></svg>
+    <div class="cal-round" style="--x:347;--w:100" data-round="p6"><span class="rnd">round 11</span><span class="nm">austrian gp</span><span class="dt">29 jun</span><span class="mk">P6</span></div>
+    <div class="cal-round" style="--x:511;--w:100" data-round="p4"><span class="rnd">round 12</span><span class="nm">british gp</span><span class="dt">12 jul</span><span class="mk">P4</span></div>
+    <div class="cal-round live" style="--x:675;--w:100" data-round="live"><span class="rnd">round 13</span><span class="nm">belgian gp</span><span class="dt">27 jul</span><span class="mk live-dot"><svg viewBox="0 0 11 11" aria-hidden="true"><circle cx="5.5" cy="5.5" r="5.5"/><circle class="pulse" cx="5.5" cy="5.5" r="5.5" data-pulse/></svg></span></div>
+    <div class="cal-round" style="--x:839;--w:114" data-round="hu"><span class="rnd">round 14</span><span class="nm">hungarian gp</span><span class="dt">03 aug</span><span class="mk ring-mk"><svg viewBox="0 0 11 11" aria-hidden="true"><circle cx="5.5" cy="5.5" r="5"/></svg></span></div>
+    <div class="cal-round" style="--x:1017;--w:76" data-round="du"><span class="rnd">round 15</span><span class="nm">dutch gp</span><span class="dt">31 aug</span><span class="mk ring-mk"><svg viewBox="0 0 11 11" aria-hidden="true"><circle cx="5.5" cy="5.5" r="5"/></svg></span></div>
+  </div>
+</section>
+
+<!-- 5. KEEP PUSHING FORWARD -->
+<footer class="foot" data-foot>
+  <div class="foot-panel">
+    <canvas class="foot-contours" data-foot-contours aria-hidden="true"></canvas>
+  </div>
+  <div class="foot-figure" data-foot-figure aria-hidden="true">
+    <img class="foot-body" data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/footer/body.webp" alt="">
+    <img class="foot-helmet" data-src="https://storage.getlayers.ai/assets/kimi-04a9449ab2/footer/helmet.webp" alt="Kimi Antonelle's helmet">
+  </div>
+
+  <div class="foot-logo" role="img" aria-label="GRID01 Racing Systems"></div>
+
+  <h2 class="foot-head">
+    <span data-reveal="word" data-stagger="130" data-trigger="view">keep pushing</span>
+    <span data-reveal="word" data-stagger="130" data-trigger="view">forward<span class="fullstop">.</span></span>
+  </h2>
+
+  <nav class="foot-nav" aria-label="Footer">
+    <a href="/driver" data-reveal="letter" data-stagger="22" data-delay="260" data-trigger="view">driver</a>
+    <a href="/season" data-reveal="letter" data-stagger="22" data-delay="340" data-trigger="view">season</a>
+    <a href="/journal" data-reveal="letter" data-stagger="22" data-delay="420" data-trigger="view">journal</a>
+    <a href="/next-race" data-reveal="letter" data-stagger="22" data-delay="500" data-trigger="view">next race</a>
+    <a href="/store" data-reveal="letter" data-stagger="22" data-delay="580" data-trigger="view">store</a>
+  </nav>
+
+  <p class="foot-copy" data-enter="rise" data-delay="640" data-trigger="view">© 2026 GRID01 Racing Systems. All rights reserved.</p>
+
+  <a href="/legal" class="cta cta-legal" data-enter="rise" data-delay="720" data-trigger="view">
+    <svg viewBox="0 0 275 50" preserveAspectRatio="none" aria-hidden="true">
+      <path class="cta-outline" d="M0.5 0.5H274.5V41.165L266.165 49.5H0.5Z"/>
+      <path class="cta-flood" d="M0.5 0.5H274.5V41.165L266.165 49.5H0.5Z"/>
+    </svg>
+    <span class="cta-label">legal documents</span>
+    <svg class="cta-arrow" viewBox="0 0 13.7071 10.7071" aria-hidden="true"><path d="M0 5.35355H13M8 10.3536L13 5.35355L8 0.353553"/></svg>
+  </a>
+
+  <ul class="foot-socials" data-enter="rise" data-delay="800" data-trigger="view">
+    <li><a href="https://instagram.com">inst</a></li>
+    <li><a href="https://x.com">x</a></li>
+    <li><a href="https://youtube.com">youtube</a></li>
+  </ul>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
