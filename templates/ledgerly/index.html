@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ledgerly — Personal finance dashboard</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,11 +16,12 @@
   <header><h1 id="title">Overview</h1><div class="range" id="range"><button data-m="3">3M</button><button class="on" data-m="6">6M</button></div></header>
   <section class="view on" id="overview">
     <div class="cards"><div class="card"><span>Net balance</span><b id="bal">0</b></div><div class="card"><span>Income, last month</span><b id="inc">0</b></div><div class="card"><span>Spent, last month</span><b id="out">0</b></div></div>
+    <div class="card" id="host"><span>Savings landscape</span><canvas id="gl" role="img" aria-label="3D chart of monthly savings and spending"></canvas></div>
     <div class="card chart"><span>Monthly savings</span><div class="bars" id="bars"></div></div>
   </section>
   <section class="view" id="spending"><div class="card"><span>Where it went this month</span><ul class="rows" id="cats"></ul></div></section>
   <section class="view" id="goals"><div class="card"><span>Savings goals</span><ul class="rows" id="goalList"></ul></div></section>
 </main>
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
 </body>
 </html>
