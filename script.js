@@ -1,0 +1,92 @@
+(() => {
+  "use strict";
+  // Each template lives in templates/<id>/index.html
+  const TEMPLATES = [
+    { id:"ascend", name:"Ascend", cat:"SaaS & Product", desc:"A dark, glowing landing page for a business-growth product, with a 3D hero.", tags:["3D","Landing","Dark"], c:["#04060f","#5df0a8","#eafff5"], t:"Scale smarter" },
+    { id:"flowstate", name:"Flowstate", cat:"SaaS & Product", desc:"A calm product page built around deep work and fewer distractions.", tags:["App","Focus","3D"], c:["#0d0f1a","#8ea2ff","#f1f3ff"], t:"Deep work" },
+    { id:"focusforge", name:"FocusForge", cat:"SaaS & Product", desc:"A bold 3D productivity studio page with a technical, tool-like feel.", tags:["3D","Studio","Bold"], c:["#0b0c10","#ff7a3d","#f5efe9"], t:"Forge focus" },
+    { id:"orbit", name:"Orbit", cat:"SaaS & Product", desc:"A command-center style landing page for a productivity dashboard.", tags:["Dashboard","3D","Dark"], c:["#05060c","#7cf7d4","#e9fffa"], t:"Command center" },
+    { id:"loopstack", name:"Loopstack", cat:"SaaS & Product", desc:"A clean, lightweight product page with no external libraries needed.", tags:["Light","Fast","Startup"], c:["#f6f7fb","#4f46e5","#14162b"], t:"Loop faster" },
+    { id:"gravity", name:"Gravity", cat:"Studio & Portfolio", desc:"A digital studio site with strong type and a confident blue accent.", tags:["Agency","Type","3D"], c:["#f2f2ee","#0e2ac5","#0a0a0a"], t:"Digital studio" },
+    { id:"lumora", name:"Lumora", cat:"Studio & Portfolio", desc:"An independent design and engineering studio with a project modal and mobile menu.", tags:["Agency","Modal","Portfolio"], c:["#0c0c10","#c9b8ff","#f4f1ff"], t:"Design & code" },
+    { id:"marcus-vane", name:"Marcus Vane", cat:"Studio & Portfolio", desc:"A personal-brand site for a founder, investor and operator.", tags:["Personal","Portfolio","Bold"], c:["#08080a","#ff3b1d","#f5f2ee"], t:"Founder. Investor." },
+    { id:"kimi-site", name:"Kimi Antonelli", cat:"Studio & Portfolio", desc:"A racing-driver site with a 3D hero, season timeline and paddock section. Split into modules.", tags:["Sports","3D","Multi-file"], c:["#07090f","#00d2be","#eef6f5"], t:"Racing systems" },
+    { id:"kilnco", name:"Kiln & Co.", cat:"Brand & Shop", desc:"A warm brand page for small-batch handmade ceramics.", tags:["Shop","Craft","Light"], c:["#f4efe6","#b5532b","#1d1a16"], t:"Handmade ceramics" },
+    { id:"soda", name:"Diet Soda", cat:"Brand & Shop", desc:"A product launch page for a drink, with a 3D can and GSAP motion.", tags:["Product","3D","Launch"], c:["#0a0a0a","#ffffff","#ffffff"], t:"Pure zero" },
+    { id:"laocoon", name:"Laocoön", cat:"3D & Sci-fi", desc:"An interactive showcase of the Laocoön statue, rendered in 3D.", tags:["3D","Museum","Interactive"], c:["#121110","#d9c7a4","#f3ecdf"], t:"The statue" },
+    { id:"orion-hologram", name:"Orion", cat:"3D & Sci-fi", desc:"A holographic assistant interface with glowing sci-fi typography.", tags:["Sci-fi","3D","Interface"], c:["#020a12","#27e1ff","#d9f9ff"], t:"Orion AI" },
+    { id:"overload", name:"Overload", cat:"3D & Sci-fi", desc:"A reactor-core experience with heavy industrial type and 3D visuals.", tags:["Sci-fi","3D","Industrial"], c:["#0c0807","#ff4d2e","#fff0ea"], t:"Reactor core" }
+  ];
+  const $ = (s, r = document) => r.querySelector(s);
+  const url = t => `templates/${t.id}/index.html`;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let cat = "All", q = "", cur = 0, timer;
+
+  const mock = t => `<span class="mock" style="--m-bg:${t.c[0]};--m-ac:${t.c[1]};--m-fg:${t.c[2]}">
+    <span class="m-nav"><span>${t.name}</span><i></i></span>
+    <span class="m-hero"><b>${t.t}</b><i></i></span>
+    <span class="m-row"><i></i><i></i><i></i></span></span>`;
+  const paint = (el, t) => { el.style.cssText = `--m-bg:${t.c[0]};--m-ac:${t.c[1]};--m-fg:${t.c[2]}`;
+    el.innerHTML = `<span class="m-nav"><span>${t.name}</span><i></i></span><span class="m-hero"><b>${t.t}</b><i></i></span><span class="m-row"><i></i><i></i><i></i></span>`; };
+
+  /* Hero stage: rotates through templates, click opens the live preview */
+  const stage = { mock:$("#stageMock"), name:$("#stageName"), cat:$("#stageCat"), url:$("#stageUrl"), dots:$("#stageDots") };
+  let s = 0;
+  stage.dots.innerHTML = TEMPLATES.map((t, i) => `<button type="button" role="tab" aria-label="${t.name}" data-i="${i}"></button>`).join("");
+  function showStage(i) {
+    s = (i + TEMPLATES.length) % TEMPLATES.length; const t = TEMPLATES[s];
+    paint(stage.mock, t); stage.name.textContent = t.name; stage.cat.textContent = t.cat; stage.url.textContent = `templates/${t.id}`;
+    stage.dots.querySelectorAll("button").forEach((b, k) => b.setAttribute("aria-selected", k === s));
+  }
+  const play = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => showStage(s + 1), 3800); };
+  stage.dots.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { showStage(+b.dataset.i); play(); } });
+  $("#stageFrame").addEventListener("click", () => openModal(s));
+  showStage(0); play();
+
+  /* Gallery */
+  const cats = ["All", ...new Set(TEMPLATES.map(t => t.cat))];
+  $("#chips").innerHTML = cats.map(c => `<button type="button" class="chip" aria-pressed="${c === "All"}">${c}</button>`).join("");
+  $("#chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return;
+    cat = b.textContent; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); });
+  $("#search").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+
+  function visible() {
+    return TEMPLATES.filter(t => (cat === "All" || t.cat === cat) &&
+      (!q || [t.name, t.cat, t.desc, ...t.tags].join(" ").toLowerCase().includes(q)));
+  }
+  function render() {
+    const list = visible();
+    $("#grid").innerHTML = list.map(t => `<article class="card">${mock(t)}
+      <div class="card-body"><span class="cat">${t.cat}</span><h3>${t.name}</h3><p>${t.desc}</p>
+      <div class="tags">${t.tags.map(x => `<span>${x}</span>`).join("")}</div>
+      <div class="card-actions"><button type="button" class="btn btn-sm" data-id="${t.id}">Preview</button>
+      <a class="btn btn-sm btn-ghost" href="${url(t)}" target="_blank" rel="noopener">Open in new tab</a></div></div></article>`).join("");
+    $("#empty").hidden = list.length > 0;
+  }
+  $("#grid").addEventListener("click", e => { const b = e.target.closest("button[data-id]");
+    if (b) openModal(TEMPLATES.findIndex(t => t.id === b.dataset.id), b); });
+  $("#count").textContent = TEMPLATES.length;
+  $("#randomBtn").addEventListener("click", e => openModal(Math.floor(Math.random() * TEMPLATES.length), e.currentTarget));
+
+  /* Live preview modal */
+  const modal = $("#modal"), frame = $("#mFrame"); let opener;
+  function openModal(i, from) {
+    cur = (i + TEMPLATES.length) % TEMPLATES.length; const t = TEMPLATES[cur];
+    opener = from || document.activeElement;
+    $("#mTitle").textContent = t.name; $("#mCat").textContent = t.cat;
+    $("#mOpen").href = url(t); frame.src = url(t);
+    modal.hidden = false; document.body.style.overflow = "hidden"; $("#close").focus();
+  }
+  function closeModal() { modal.hidden = true; frame.src = "about:blank"; document.body.style.overflow = ""; opener && opener.focus && opener.focus(); }
+  $("#close").addEventListener("click", closeModal);
+  $("#prev").addEventListener("click", () => openModal(cur - 1, opener));
+  $("#next").addEventListener("click", () => openModal(cur + 1, opener));
+  document.querySelector(".seg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+    document.querySelectorAll(".seg button").forEach(x => x.classList.toggle("on", x === b)); frame.style.width = b.dataset.w; });
+  document.addEventListener("keydown", e => { if (modal.hidden) return;
+    if (e.key === "Escape") closeModal();
+    if (e.key === "ArrowRight") $("#next").click();
+    if (e.key === "ArrowLeft") $("#prev").click(); });
+
+  render();
+})();
