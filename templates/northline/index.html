@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Northline — Architecture studio</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +14,7 @@
 <section class="hero">
   <h1>We shape quiet buildings.</h1>
   <p class="mono">Architecture and interiors. Studio in Pune, projects across India.</p>
-  <div class="grid-art" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <canvas id="gl" class="bg3d" aria-hidden="true"></canvas>
 </section>
 <section id="work">
   <h2>Selected work</h2>
@@ -38,6 +39,6 @@
 <section id="contact" class="contact"><h2>Planning a building?</h2><a class="btn" href="mailto:studio@northline.example">studio@northline.example</a></section>
 </main>
 <footer class="mono"><span>© 2026 Northline Architects</span><span>18.5204° N, 73.8567° E</span></footer>
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
 </body>
 </html>
