@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Malhotra — Music producer</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="#top">DEV M.</a><nav><a href="#releases">Releases</a><a href="#about">About</a><a href="#book">Book</a></nav></header>
+<main id="top">
+<section class="hero"><h1>Dev<br>Malhotra</h1><p>Producer and live electronic artist. Eleven years of club nights, film scores and one very loud bass guitar.</p><a class="btn" href="#book">Book Dev</a></section>
+<section class="marquee" aria-label="Genres"><div><span>Techno</span><span>Ambient</span><span>Film score</span><span>Bass house</span><span>Live sets</span><span>Techno</span><span>Ambient</span><span>Film score</span><span>Bass house</span><span>Live sets</span></div></section>
+<section id="releases" class="wrap"><h2>Latest releases</h2>
+  <div class="tracks" id="tracks">
+    <button class="track" data-n="Midnight Freight"><i class="eq"><b></b><b></b><b></b></i><span>Midnight Freight</span><em>EP · 2026</em></button>
+    <button class="track" data-n="Glass Monsoon"><i class="eq"><b></b><b></b><b></b></i><span>Glass Monsoon</span><em>Single · 2026</em></button>
+    <button class="track" data-n="Salt Line"><i class="eq"><b></b><b></b><b></b></i><span>Salt Line</span><em>Album · 2025</em></button>
+    <button class="track" data-n="Low Tide Radio"><i class="eq"><b></b><b></b><b></b></i><span>Low Tide Radio</span><em>Mix · 2025</em></button>
+  </div><p class="hint" id="now">Select a track to preview the player.</p>
+</section>
+<section id="about" class="wrap stats">
+  <div><b data-n="11">0</b><span>years performing</span></div><div><b data-n="240">0</b><span>live shows</span></div><div><b data-n="18">0</b><span>cities toured</span></div>
+</section>
+<section id="book" class="wrap"><h2>Book a show</h2>
+  <form id="form"><input name="name" placeholder="Your name" required><input name="mail" type="email" placeholder="Email" required><textarea name="msg" rows="4" placeholder="Date, venue and crowd size"></textarea><button class="btn" type="submit">Send request</button><p id="ok" role="status"></p></form>
+</section>
+</main>
+<footer><span>© 2026 Dev Malhotra</span><a href="#top">Back to top</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
