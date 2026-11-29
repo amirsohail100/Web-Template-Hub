@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dev Malhotra — Music producer</title>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="nav"><a class="logo" href="#top">DEV M.</a><nav><a href="#releases">Releases</a><a href="#about">About</a><a href="#book">Book</a></nav></header>
 <main id="top">
-<section class="hero"><h1>Dev<br>Malhotra</h1><p>Producer and live electronic artist. Eleven years of club nights, film scores and one very loud bass guitar.</p><a class="btn" href="#book">Book Dev</a></section>
+<section class="hero" id="host"><canvas id="gl" class="bg3d" aria-hidden="true"></canvas><h1>Dev<br>Malhotra</h1><p>Producer and live electronic artist. Eleven years of club nights, film scores and one very loud bass guitar.</p><a class="btn" href="#book">Book Dev</a></section>
 <section class="marquee" aria-label="Genres"><div><span>Techno</span><span>Ambient</span><span>Film score</span><span>Bass house</span><span>Live sets</span><span>Techno</span><span>Ambient</span><span>Film score</span><span>Bass house</span><span>Live sets</span></div></section>
 <section id="releases" class="wrap"><h2>Latest releases</h2>
   <div class="tracks" id="tracks">
@@ -28,6 +29,6 @@
 </section>
 </main>
 <footer><span>© 2026 Dev Malhotra</span><a href="#top">Back to top</a></footer>
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
 </body>
 </html>
