@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebTemplateHub — Website templates you can preview before you use</title>
+<meta name="description" content="14 hand-built website templates. Preview each one live, then copy the folder: plain HTML, CSS and JavaScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="logo" href="#top" aria-label="WebTemplateHub home"><span class="logo-mark"></span>WebTemplateHub</a>
+  <nav aria-label="Main">
+    <a href="#templates">Templates</a>
+    <a href="#how">How it works</a>
+    <a class="btn btn-sm" href="#templates">Browse all</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="pill"><span class="dot"></span><span id="count">14</span> templates, all open to preview</p>
+    <h1>Websites that look expensive. Ready to use today.</h1>
+    <p class="lead">Every template is hand-built in plain HTML, CSS and JavaScript. Open any of them live, click around, and take the folder when it feels right.</p>
+    <div class="cta">
+      <a class="btn" href="#templates">Explore templates</a>
+      <button class="btn btn-ghost" id="randomBtn" type="button">Surprise me</button>
+    </div>
+  </div>
+
+  <div class="stage" aria-label="Featured template">
+    <button class="frame" id="stageFrame" type="button" aria-label="Preview featured template">
+      <span class="frame-bar"><i></i><i></i><i></i><b id="stageUrl">templates/ascend</b></span>
+      <span class="mock" id="stageMock"></span>
+    </button>
+    <div class="stage-meta">
+      <div><strong id="stageName">Ascend</strong><span id="stageCat">SaaS &amp; Product</span></div>
+      <div class="dots" id="stageDots" role="tablist" aria-label="Choose featured template"></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="What you get">
+  <div><strong>3 files</strong><span>index.html, style.css, script.js in every folder</span></div>
+  <div><strong>Live preview</strong><span>See the real page, desktop and mobile, before you decide</span></div>
+  <div><strong>No build step</strong><span>Open with a local server and start editing</span></div>
+  <div><strong>Fully responsive</strong><span>Tested from phone width to wide desktop</span></div>
+</section>
+
+<section class="gallery" id="templates">
+  <div class="sec-head">
+    <h2>Choose a template</h2>
+    <p>Pick a style, then select <em>Preview</em> to see it running live.</p>
+  </div>
+  <div class="tools">
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <label class="search"><span class="sr">Search templates</span><input id="search" type="search" placeholder="Search by name or tag" autocomplete="off"></label>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <p class="empty" id="empty" hidden>No template matches that search. Clear the search or choose another category.</p>
+</section>
+
+<section class="how" id="how">
+  <div class="sec-head"><h2>From preview to your own site in three steps</h2></div>
+  <ol class="steps">
+    <li><h3>Browse and filter</h3><p>Narrow the list by category, or search for a tag like <em>3D</em> or <em>portfolio</em>.</p></li>
+    <li><h3>Preview it live</h3><p>Open the template in a full-size window and switch between desktop and mobile widths.</p></li>
+    <li><h3>Copy the folder</h3><p>Take the template folder, change the text and images, and publish it anywhere that hosts static files.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer class="foot">
+  <span class="logo"><span class="logo-mark"></span>WebTemplateHub</span>
+  <p>Built with plain HTML, CSS and JavaScript. Use a local server to run templates that load 3D libraries.</p>
+  <a href="#top">Back to top</a>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="m-bar">
+    <div class="m-title"><strong id="mTitle"></strong><span id="mCat"></span></div>
+    <div class="m-actions">
+      <div class="seg" role="group" aria-label="Preview size">
+        <button type="button" data-w="100%" class="on">Desktop</button>
+        <button type="button" data-w="390px">Mobile</button>
+      </div>
+      <button type="button" class="btn btn-sm btn-ghost" id="prev">Previous</button>
+      <button type="button" class="btn btn-sm btn-ghost" id="next">Next</button>
+      <a class="btn btn-sm" id="mOpen" target="_blank" rel="noopener">Open full page</a>
+      <button type="button" class="btn btn-sm btn-ghost" id="close">Close</button>
+    </div>
+  </div>
+  <div class="m-body"><iframe id="mFrame" title="Template preview" loading="lazy"></iframe></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
