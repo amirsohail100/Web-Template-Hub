@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercurio — Maison de parfum</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="logo" href="#top">Mercurio</a><nav><a href="#scents">Fragrances</a><a href="#story">Story</a><a href="#order">Order</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Liquid, remembered.</h1><p>Three eaux de parfum, each poured by hand from a single batch. Move your cursor and the liquid follows.</p></section>
+<section class="s" id="scents"><div class="panel"><h2>Choose a scent</h2>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Fragrances"></div>
+  <h3 id="sName"></h3><p id="sNotes"></p><b id="sPrice"></b></div></section>
+<section class="s" id="story"><div class="panel"><h2>Made slowly</h2><p>Every batch rests for ninety days before it is bottled. We use fewer ingredients than most houses, and we use more of each.</p></div></section>
+<section class="s" id="order"><div class="panel"><h2>Order a bottle</h2><p>Each 50 ml bottle ships in a glass case with a refill pouch for the next one.</p><a class="btn" href="mailto:atelier@mercurio.example">Reserve yours</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
