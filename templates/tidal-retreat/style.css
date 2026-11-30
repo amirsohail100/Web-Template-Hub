@@ -1,0 +1,18 @@
+:root{--text:#fff;--glass:rgba(6,40,62,.5);--line:rgba(255,255,255,.22);--accent:#ffd9a0;--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#a5cdf2;color:var(--text);font:400 1.05rem/1.65 var(--sans)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;padding:20px max(20px,5vw);text-shadow:0 1px 12px rgba(0,40,80,.5)}
+.logo{font:800 1.6rem var(--serif)}nav{display:flex;gap:26px;font-weight:500}nav a:hover{color:var(--accent)}
+main{position:relative;z-index:2;text-shadow:0 1px 16px rgba(0,40,80,.35)}
+.s{min-height:100vh;display:flex;align-items:center;padding:100px max(20px,7vw)}.hero{flex-direction:column;align-items:flex-start;justify-content:center}
+h1{font:800 clamp(3.2rem,9vw,8rem)/.95 var(--serif);letter-spacing:-.03em;max-width:10ch}
+.hero p{max-width:30rem;margin:24px 0 30px;font-size:1.2rem}
+h2{font:700 clamp(2rem,4.5vw,3.4rem)/1.05 var(--serif);letter-spacing:-.02em;margin-bottom:28px}.wrap{width:100%;max-width:1080px;margin-inline:auto}.center{text-align:center}.center p{margin-bottom:26px}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;background:#fff;color:#063a58;font-weight:600;text-shadow:none;transition:.3s}.btn:hover{background:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.cards article,.days li{padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--glass);backdrop-filter:blur(14px);text-shadow:none}
+.cards h3{font:700 1.5rem var(--serif);margin-bottom:8px}.cards b{display:block;margin-top:16px;color:var(--accent)}
+.days{list-style:none;display:grid;gap:14px;max-width:640px}.days b{display:block;font:700 1.3rem var(--serif);color:var(--accent)}
+@media(max-width:700px){nav a:not(:last-child){display:none}}
