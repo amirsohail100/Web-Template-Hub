@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism — Museum of glass and light</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="logo" href="#top">Prism</a><nav><a href="#now">Now showing</a><a href="#visit">Visit</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Light, bent.</h1><p>A museum of glass sculpture. The piece behind this text is rendered live, and it bends the colours around it the way real glass does.</p></section>
+<section class="s" id="now"><div class="exh"><h2>Now showing</h2>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Exhibitions"></div>
+  <h3 id="xName"></h3><p id="xDesc"></p></div></section>
+<section class="s" id="visit"><div class="exh"><h2>Plan your visit</h2><p>Open Tuesday to Sunday, 10 a.m. to 6 p.m. Late opening on the first Friday of every month.</p><p class="addr">22 Foundry Road, Kala Ghoda, Mumbai</p><a class="btn" href="mailto:visit@prism.example">Book tickets</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
