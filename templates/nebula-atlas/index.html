@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nebula Atlas — Fly through a galaxy</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="hud" aria-hidden="true"><span id="pct">0%</span><i><b id="bar"></b></i></div>
+<header><a class="logo" href="#top">Nebula Atlas</a><nav><a href="#arms">Arms</a><a href="#core">Core</a><a href="#edge">Edge</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Fly through a galaxy.</h1><p>Seventy thousand stars, drawn live in your browser. Scroll to travel from the outer dark, through the glowing centre, and out the far side.</p><span class="hint">Scroll to begin</span></section>
+<section class="s" id="arms"><div class="panel"><h2>Four spiral arms</h2><p>Young blue stars gather in the arms, where gas is packed tight enough to keep forming new ones. Watch them sweep past as you drop into the disc.</p></div></section>
+<section class="s r" id="core"><div class="panel"><h2>A crowded, glowing core</h2><p>Older, warmer stars pile up near the middle. Everything here orbits a heavy centre, and the inner stars circle it faster than the outer ones.</p></div></section>
+<section class="s" id="edge"><div class="panel"><h2>The quiet edge</h2><p>Out past the last arm the stars thin out and the dark gets deep. This is where the tour ends, and where yours can begin.</p><a class="btn" href="mailto:hello@nebulaatlas.example">Start the tour</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
