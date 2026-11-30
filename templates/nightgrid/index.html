@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightgrid — The operating system for the city after dark</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="logo" href="#top">NIGHTGRID</a><nav><a href="#features">Platform</a><a href="#numbers">Numbers</a><a class="btn sm" href="#demo">Book a demo</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>The operating system for the city after dark.</h1><p>Lighting, traffic, transit and emergency response on one live map. Scroll to fly down an avenue of a simulated city.</p><a class="btn" href="#demo">Book a demo</a></section>
+<section class="s" id="features"><div class="grid3">
+  <article><h3>Adaptive lighting</h3><p>Streetlights dim where no one is and brighten ahead of anyone who is.</p></article>
+  <article><h3>Live traffic</h3><p>Signals retime every few seconds based on what is actually on the road.</p></article>
+  <article><h3>Faster response</h3><p>Dispatch sees every incident on one map, with the nearest unit already routed.</p></article></div></section>
+<section class="s" id="numbers"><div class="stats"><div><b>38%</b><span>less energy used by streetlights</span></div><div><b>22%</b><span>shorter average commute at peak</span></div><div><b>4 min</b><span>faster emergency arrival</span></div></div></section>
+<section class="s" id="demo"><div class="cta"><h2>See your city in the grid.</h2><a class="btn" href="mailto:demo@nightgrid.example">Book a demo</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
