@@ -1,0 +1,18 @@
+:root{--bg:#02030a;--text:#e9edff;--muted:#a3acd1;--a:#8aa4ff;--b:#ffb27a;--sans:"Inter",system-ui,sans-serif;--disp:"Space Grotesk",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.65 var(--sans)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header,main,.hud{position:relative;z-index:2}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:20px max(20px,5vw);mix-blend-mode:difference}
+.logo{font:700 1.15rem var(--disp)}nav{display:flex;gap:26px}nav a{color:var(--muted)}nav a:hover{color:#fff}
+.hud{position:fixed;right:22px;top:50%;translate:0 -50%;display:flex;flex-direction:column;align-items:center;gap:10px;font:500 .78rem var(--disp);color:var(--muted)}
+.hud i{display:block;width:3px;height:140px;background:rgba(255,255,255,.14);border-radius:3px;overflow:hidden}.hud b{display:block;height:100%;background:linear-gradient(var(--b),var(--a));transform-origin:top;transform:scaleY(0)}
+.s{min-height:120vh;display:flex;align-items:center;padding:0 max(20px,8vw)}.s.r{justify-content:flex-end}
+.hero{flex-direction:column;align-items:flex-start;justify-content:center;min-height:100vh}
+h1{font:700 clamp(3rem,9vw,8rem)/.95 var(--disp);letter-spacing:-.04em;max-width:11ch}
+.hero p{max-width:30rem;margin:26px 0;color:var(--muted);font-size:1.15rem}.hint{font:500 .9rem var(--disp);color:var(--b)}
+.panel{max-width:30rem;padding:34px;border:1px solid rgba(160,175,255,.2);border-radius:22px;background:rgba(6,9,26,.5);backdrop-filter:blur(14px)}
+h2{font:700 2rem/1.1 var(--disp);letter-spacing:-.02em;margin-bottom:14px}.panel p{color:var(--muted)}
+.btn{display:inline-block;margin-top:24px;padding:14px 28px;border-radius:999px;background:var(--text);color:#02030a;font-weight:600;transition:.3s}.btn:hover{background:var(--b)}
+@media(max-width:700px){.hud{display:none}nav a:not(:last-child){display:none}}
