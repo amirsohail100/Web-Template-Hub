@@ -1,0 +1,17 @@
+:root{--bg:#e9e1d3;--ink:#2a1b18;--muted:#6b5a52;--wine:#7a1626;--gold:#b88a3e;--line:rgba(42,27,24,.2);--serif:"Playfair Display",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--sans)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header,main{position:relative;z-index:2}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:22px max(20px,5vw)}
+.logo{font:700 1.8rem var(--serif);letter-spacing:.04em}nav{display:flex;gap:26px;color:var(--muted)}nav a:hover{color:var(--wine)}
+.s{min-height:100vh;display:flex;align-items:center;padding:100px max(20px,7vw)}.hero{flex-direction:column;align-items:flex-start;justify-content:flex-start;padding-top:16vh}
+h1{font:700 clamp(3.4rem,10vw,8.5rem)/.92 var(--serif);letter-spacing:-.02em;max-width:9ch}h1 em{font-weight:500;color:var(--wine)}
+.hero p{max-width:28rem;margin-top:24px;color:var(--muted);font-size:1.15rem}
+h2{font:700 clamp(2rem,4.5vw,3.2rem)/1.05 var(--serif);margin-bottom:24px}.wrap{width:100%;max-width:1080px;margin-inline:auto}.center{text-align:center}.center p{margin-bottom:26px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.cards article,.panel{padding:28px;border:1px solid var(--line);border-radius:6px;background:rgba(233,225,211,.78);backdrop-filter:blur(10px)}.panel{max-width:30rem}.panel p,.cards p{color:var(--muted)}
+.cards h3{font:700 1.5rem var(--serif);margin-bottom:6px}.cards b{display:block;margin-top:14px;color:var(--wine);font-family:var(--serif)}
+.btn{display:inline-block;padding:15px 32px;background:var(--ink);color:var(--bg);letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;transition:.3s}.btn:hover{background:var(--wine)}
+@media(max-width:700px){nav a:not(:last-child){display:none}.hero{padding-top:12vh}}
