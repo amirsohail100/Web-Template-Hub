@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hexa — Compute that scales like a honeycomb</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="logo" href="#top">Hexa</a><nav><a href="#features">Features</a><a href="#numbers">Numbers</a><a class="btn sm" href="#start">Start free</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Compute that scales like a honeycomb.</h1><p>Add a node and the cluster reshapes itself. Move your mouse over the grid, click to send a pulse, or switch the scenario below.</p>
+  <div class="seg" id="modes" role="group" aria-label="Cluster scenario"><button class="on" data-m="idle">Idle</button><button data-m="load">Peak load</button><button data-m="failover">Failover</button></div>
+  <p class="mono" id="status">Cluster idle. 7,056 nodes healthy.</p></section>
+<section class="s" id="features"><div class="grid3">
+  <article><h3>Scales in seconds</h3><p>New nodes join the cluster in under ten seconds, with no restart.</p></article>
+  <article><h3>Heals on its own</h3><p>When a node drops, its work moves to the neighbours around it.</p></article>
+  <article><h3>Priced per second</h3><p>You pay for the compute you use and nothing while it sleeps.</p></article></div></section>
+<section class="s" id="numbers"><div class="stats"><div><b>99.99%</b><span>uptime over the last year</span></div><div><b>7,056</b><span>nodes in this demo grid</span></div><div><b>9 s</b><span>median time to add a node</span></div></div></section>
+<section class="s" id="start"><div class="cta"><h2>Run your first job today.</h2><a class="btn" href="mailto:hello@hexa.example">Start free</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
