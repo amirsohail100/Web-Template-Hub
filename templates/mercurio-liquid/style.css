@@ -1,0 +1,15 @@
+:root{--bg:#06070d;--text:#f2f3fa;--muted:#a3a7c0;--line:rgba(200,210,255,.2);--a:#9fd0ff;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.65 var(--sans)}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header,main{position:relative;z-index:2}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:22px max(20px,5vw);mix-blend-mode:difference}
+.logo{font:700 1.6rem var(--serif);letter-spacing:.14em;text-transform:uppercase}nav{display:flex;gap:26px}
+.s{min-height:100vh;display:flex;align-items:center;padding:100px max(20px,7vw)}.hero{flex-direction:column;align-items:flex-start;justify-content:flex-end;padding-bottom:14vh}
+h1{font:600 clamp(3.6rem,12vw,10rem)/.88 var(--serif);letter-spacing:-.03em;font-style:italic}.hero p{max-width:28rem;margin-top:22px;color:var(--muted);font-size:1.15rem}
+.panel{max-width:30rem;padding:36px;border:1px solid var(--line);border-radius:4px;background:rgba(6,7,13,.55);backdrop-filter:blur(14px)}
+h2{font:600 clamp(2rem,4vw,2.8rem)/1 var(--serif);margin-bottom:20px}h3{font:700 2rem var(--serif);margin:22px 0 6px;color:var(--a);transition:color .6s}.panel p{color:var(--muted)}.panel b{display:block;margin-top:14px;font:600 1.3rem var(--serif)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--muted);transition:.25s}.tabs .on{background:var(--text);color:#06070d;border-color:var(--text);font-weight:600}
+.btn{display:inline-block;margin-top:24px;padding:14px 30px;border:1px solid var(--text);letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;transition:.3s}.btn:hover{background:var(--text);color:#06070d}
+@media(max-width:700px){nav a:not(:last-child){display:none}}
