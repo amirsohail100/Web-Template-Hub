@@ -1,0 +1,19 @@
+:root{--bg:#030204;--text:#fbeee4;--muted:#c4a898;--fire:#ff5a1a;--gold:#ffc060;--line:rgba(255,140,70,.22);--disp:"Oswald",sans-serif;--sans:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.65 var(--sans)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header,main{position:relative;z-index:2}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px max(20px,5vw);background:linear-gradient(rgba(3,2,4,.8),transparent)}
+.logo{font:700 1.7rem var(--disp);letter-spacing:.12em;color:var(--fire)}nav{display:flex;align-items:center;gap:26px;color:var(--muted)}nav a:hover{color:var(--text)}
+.btn{display:inline-block;padding:14px 30px;background:var(--fire);color:#1a0600;font:700 1rem var(--disp);letter-spacing:.08em;text-transform:uppercase;transition:.3s}.btn:hover{background:var(--gold)}.btn.sm{padding:8px 18px;font-size:.9rem}
+.s{min-height:110vh;display:flex;align-items:center;padding:100px max(20px,7vw)}.s.r{justify-content:flex-end}
+.hero{flex-direction:column;align-items:flex-start;justify-content:center;min-height:100vh}
+h1{font:700 clamp(3.2rem,9vw,8rem)/.92 var(--disp);text-transform:uppercase;letter-spacing:-.01em;max-width:11ch}
+.hero p{max-width:30rem;margin:24px 0 30px;color:var(--muted);font-size:1.15rem}
+.panel,article{padding:32px;border:1px solid var(--line);background:rgba(10,4,2,.6);backdrop-filter:blur(12px)}.panel{max-width:30rem}
+h2{font:700 clamp(2rem,4.5vw,3.2rem)/1 var(--disp);text-transform:uppercase;margin-bottom:16px}.panel p,article p{color:var(--muted)}
+h3{font:700 1.5rem var(--disp);text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;width:100%}
+.cta{margin:auto;text-align:center}.cta h2{font-size:clamp(2.4rem,7vw,5.4rem);max-width:12ch;margin:0 auto 28px}
+@media(max-width:700px){nav a:not(.btn){display:none}}
