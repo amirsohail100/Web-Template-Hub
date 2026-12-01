@@ -1,0 +1,17 @@
+:root{--bg:#240409;--text:#fff6ee;--muted:#f1c9c0;--red:#ff2a3d;--cream:#ffe9c9;--line:rgba(255,200,180,.28);--disp:"Lilita One",sans-serif;--sans:"Poppins",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.65 var(--sans)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header,main,.prog{position:relative;z-index:2}
+.prog{position:fixed;left:0;right:0;bottom:0;height:5px;background:rgba(255,255,255,.12)}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--cream));transform-origin:left;transform:scaleX(0)}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px max(20px,5vw)}
+.logo{font:400 2rem var(--disp);color:var(--cream);letter-spacing:.02em;transform:rotate(-3deg)}nav{display:flex;align-items:center;gap:26px;font-weight:500}nav a:hover{color:var(--cream)}
+.btn{display:inline-block;padding:14px 32px;border-radius:999px;background:var(--cream);color:#7a0c18;font:400 1.15rem var(--disp);letter-spacing:.04em;transition:.25s}.btn:hover{background:#fff;transform:rotate(-2deg) scale(1.04)}.btn.sm{padding:7px 20px;font-size:1rem}
+.s{min-height:115vh;display:flex;align-items:center;padding:100px max(20px,7vw)}.s.r{justify-content:flex-end}.hero{flex-direction:column;align-items:flex-start;justify-content:center;min-height:100vh}
+h1{font:400 clamp(4rem,12vw,10rem)/.9 var(--disp);text-transform:uppercase;letter-spacing:.01em;max-width:7ch;text-shadow:0 4px 0 #8a0f1c}.hero p{max-width:28rem;margin:22px 0 22px;color:var(--muted);font-size:1.15rem}.hint{font-weight:600;color:var(--cream)}
+.panel,article{padding:30px;border:2px solid var(--line);border-radius:24px;background:rgba(36,4,9,.62);backdrop-filter:blur(12px)}.panel{max-width:28rem}
+h2{font:400 clamp(2rem,4.6vw,3.2rem)/1 var(--disp);text-transform:uppercase;margin-bottom:12px;color:var(--cream)}.panel p,article p{color:var(--muted)}h3{font:400 1.6rem var(--disp);color:var(--cream);margin-bottom:6px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;width:100%}
+.cta{margin:auto;text-align:center}.cta h2{font-size:clamp(2.6rem,7vw,5.6rem);max-width:10ch;margin:0 auto 28px}
+@media(max-width:700px){nav a:not(.btn){display:none}}
