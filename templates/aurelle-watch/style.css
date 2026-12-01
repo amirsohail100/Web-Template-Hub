@@ -1,0 +1,17 @@
+:root{--bg:#07110d;--text:#efe9dc;--muted:#a9b3a8;--gold:#d9a441;--line:rgba(217,164,65,.3);--serif:"Marcellus",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:300 1.1rem/1.7 var(--sans)}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+header,main,.prog{position:relative;z-index:2}
+.prog{position:fixed;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}.prog i{display:block;height:100%;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px max(20px,5vw)}
+.logo{font:400 1.4rem var(--serif);letter-spacing:.4em}nav{display:flex;align-items:center;gap:28px;color:var(--muted);font-weight:400}nav a:hover{color:var(--text)}
+.btn{display:inline-block;padding:14px 32px;border:1px solid var(--gold);color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:500;transition:.3s}.btn:hover{background:var(--gold);color:#0b130f}.btn.sm{padding:8px 18px;font-size:.7rem}
+.s{min-height:120vh;display:flex;align-items:center;padding:100px max(20px,7vw)}.s.r{justify-content:flex-end}.hero{flex-direction:column;align-items:flex-start;justify-content:center;min-height:100vh}
+h1{font:400 clamp(3rem,8.4vw,7rem)/1 var(--serif);letter-spacing:-.01em;max-width:9ch}.hero p{max-width:28rem;margin:24px 0 20px;color:var(--muted)}.hint{color:var(--gold);font-size:.9rem;letter-spacing:.1em}
+.panel,.stats div{padding:32px;border:1px solid var(--line);background:rgba(7,17,13,.7);backdrop-filter:blur(10px)}.panel{max-width:28rem}
+h2{font:400 clamp(1.9rem,4vw,2.8rem)/1.05 var(--serif);margin-bottom:14px;color:var(--gold)}.panel p,.stats span{color:var(--muted)}
+.stats{display:grid;gap:14px;max-width:24rem}.stats b{display:block;font:400 clamp(2.2rem,4.6vw,3.2rem)/1 var(--serif);color:var(--gold)}
+.cta{margin:auto;text-align:center}.cta h2{font-size:clamp(2.6rem,6.6vw,5.4rem);max-width:11ch;margin:0 auto 28px;color:var(--text)}
+@media(max-width:700px){nav a:not(.btn){display:none}}
