@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summit — Trail maps you can read</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header><a class="logo" href="#top">SUMMIT</a><nav><a href="#route">The route</a><a href="#maps">Maps</a><a class="btn sm" href="#get">Get the app</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Read the mountain.</h1><p>Summit turns real elevation data into maps you can actually feel. The terrain behind this text is drawn live: every thin line is 2 metres of climb. Scroll to follow the trail to the top.</p><a class="btn" href="#route">Follow the trail</a></section>
+<section class="s" id="route"><div class="panel"><h2>The Ridge Loop</h2><p>A long, steady climb through forest, out onto open ridge, and up to the summit cairn. The glowing marker shows where you are along the route.</p>
+  <dl><div><dt>Distance</dt><dd>14.2 km</dd></div><div><dt>Climb</dt><dd>1,180 m</dd></div><div><dt>Time</dt><dd>6 h</dd></div></dl></div></section>
+<section class="s r" id="maps"><div class="panel"><h2>Maps that work offline</h2><p>Download any region before you leave. Contours, trails and water sources stay with you when the signal does not.</p></div></section>
+<section class="s" id="get"><div class="cta"><h2>Know the climb before you start it.</h2><a class="btn" href="mailto:hello@summit.example">Get the app</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
