@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltz — Charge on</title>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<header><a class="logo" href="#top">VOLTZ</a><nav><a href="#surge">The surge</a><a href="#inside">What’s inside</a><a class="btn sm" href="#find">Find Voltz</a></nav></header>
+<main id="top">
+<section class="s hero"><h1 class="sr">Voltz</h1><p>Zero sugar. 200 mg of caffeine. A lot of electricity. Move your cursor and the arcs follow it, and scroll to trigger the surge.</p><span class="hint">Scroll to charge ↓</span></section>
+<section class="s r" id="surge"><div class="panel"><h2>Hit the surge</h2><p>Voltz gives you a clean lift in about ten minutes, then keeps it going for hours with no crash. Crack one open before training, a long drive, or a late deadline.</p></div></section>
+<section class="s"><div class="panel"><h2>Charged, not sugary</h2><p>Sweetened with a blend of plant sweeteners and flavoured with real citrus. Every can has electrolytes and B vitamins, and nothing you cannot pronounce.</p></div></section>
+<section class="s" id="inside"><div class="stats"><div><b>200 mg</b><span>natural caffeine per can</span></div><div><b>0 g</b><span>sugar</span></div><div><b>5 kcal</b><span>per can</span></div></div></section>
+<section class="s" id="find"><div class="cta"><h2>Charge on.</h2><a class="btn" href="mailto:hello@voltz.example">Find Voltz near you</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
