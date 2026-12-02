@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinita — Museum of generative art</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<header><a class="logo" href="#top">Infinita</a><nav><a href="#shape">The shape</a><a href="#shows">Exhibitions</a><a class="btn sm" href="#visit">Tickets</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Infinity, <em>up close.</em></h1><p>Infinita is a museum for art made by equations. The shape behind this text is a 3D fractal drawn live: tens of thousands of rays per frame, each one tracing through it. Drag your cursor to look around and scroll to fly inside.</p><span class="hint">Scroll to go deeper ↓</span></section>
+<section class="s r" id="shape"><div class="panel"><h2>One equation, repeated</h2><p>This form is called a Mandelbulb. It starts from a single short formula applied to a point, over and over. Small changes to the formula, like the power you see changing as you scroll, grow into entirely new worlds.</p></div></section>
+<section class="s"><div class="panel"><h2>Closer than the eye can go</h2><p>Zoom in and the detail never runs out. Every curl and spike contains smaller copies of itself, down to a scale no print could ever hold.</p></div></section>
+<section class="s" id="shows"><div class="grid3"><article><h3>Folding Space</h3><p>Seven fractals, shown on seven-metre walls.</p></article><article><h3>Noise Gardens</h3><p>Living landscapes grown from random seeds.</p></article><article><h3>Machine Dreams</h3><p>Images made with the help of learning systems.</p></article></div></section>
+<section class="s" id="visit"><div class="cta"><h2>Step inside the equation.</h2><a class="btn" href="mailto:visit@infinita.example">Book tickets</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
