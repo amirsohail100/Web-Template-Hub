@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auralis — Chase the northern lights</title>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<header><a class="logo" href="#top">Auralis</a><nav><a href="#trips">Trips</a><a href="#why">Why Norway</a><a class="btn sm" href="#book">Book</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Chase the northern lights.</h1><p>Small-group trips to the Arctic, timed to the darkest nights of the year. Every light in the sky behind this text is one of 262,144 particles flowing live. Move your cursor to stir them.</p><span class="hint">Scroll to go north ↓</span></section>
+<section class="s r" id="trips"><div class="panel"><h2>Three nights, one sky</h2><p>We base ourselves outside Tromsø, far from city light, and drive out each night to wherever the clouds clear. Guides, heated cabins and hot food come with every trip.</p></div></section>
+<section class="s"><div class="panel"><h2>Why it happens</h2><p>Charged particles from the sun hit gases high in our atmosphere and make them glow. Green is oxygen at about 100 km up. Purple and red come from higher, thinner air.</p></div></section>
+<section class="s" id="why"><div class="grid3"><article><h3>Seen on 9 of 10 trips</h3><p>We pick dates and places to give you the best chance.</p></article><article><h3>Groups of eight</h3><p>Small enough to talk to your guide the whole night.</p></article><article><h3>Photography help</h3><p>We teach you how to capture the lights on your own phone or camera.</p></article></div></section>
+<section class="s" id="book"><div class="cta"><h2>Go where the sky moves.</h2><a class="btn" href="mailto:trips@auralis.example">Reserve a place</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
