@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquor — Still water from the Alps</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<header><a class="logo" href="#top">Aquor</a><nav><a href="#source">The source</a><a href="#pure">Purity</a><a class="btn sm" href="#order">Order</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Still water, <em>stirred.</em></h1><p>Aquor is natural mineral water from a spring 1,800 metres up in the Alps. The pool behind this text is a live wave simulation. Move your cursor across it, and scroll to bring the rain.</p><span class="hint">Touch the water ↓</span></section>
+<section class="s r" id="source"><div class="panel"><h2>From the mountain</h2><p>Rain and snowmelt take about twenty years to filter down through the rock to our spring. By the time it reaches us it is cold, clear and perfectly balanced.</p></div></section>
+<section class="s"><div class="panel"><h2>Nothing added</h2><p>No treatment, no additives. We bottle it where it comes out of the ground, in glass, within an hour.</p></div></section>
+<section class="s" id="pure"><div class="stats"><div><b>7.4</b><span>natural pH</span></div><div><b>1,800 m</b><span>spring altitude</span></div><div><b>0</b><span>additives or treatments</span></div></div></section>
+<section class="s" id="order"><div class="cta"><h2>Taste the mountain.</h2><a class="btn" href="mailto:hello@aquor.example">Order a case</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
