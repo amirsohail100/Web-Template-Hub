@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbita — Internet from orbit</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<header><a class="logo" href="#top">ORBITA</a><nav><a href="#mesh">The mesh</a><a href="#reach">Coverage</a><a class="btn sm" href="#join">Get connected</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Internet from orbit.</h1><p>Orbita connects places that cables never reached. The planet behind this text, with its clouds, city lights and a mesh of satellites, is rendered live. Scroll to fly from deep space down to a ground station.</p><span class="hint">Scroll to descend ↓</span></section>
+<section class="s r" id="mesh"><div class="panel"><h2>A mesh, not a dish</h2><p>Each satellite talks to its four closest neighbours with lasers, so data can cross an ocean without ever touching the ground. The glowing lines are those links.</p></div></section>
+<section class="s"><div class="panel"><h2>Always one overhead</h2><p>From any ground station, a satellite is always in view. When one drops below the horizon, the next one is already there, and you never notice the handover.</p></div></section>
+<section class="s" id="reach"><div class="stats"><div><b>600</b><span>satellites in this simulation</span></div><div><b>40 ms</b><span>typical round-trip latency</span></div><div><b>190</b><span>countries and territories covered</span></div></div></section>
+<section class="s" id="join"><div class="cta"><h2>Switch on anywhere.</h2><a class="btn" href="mailto:connect@orbita.example">Get connected</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
