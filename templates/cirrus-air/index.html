@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cirrus Air — Fly above it all</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<header><a class="logo" href="#top">Cirrus</a><nav><a href="#cabin">Cabin</a><a href="#routes">Routes</a><a class="btn sm" href="#book">Book a flight</a></nav></header>
+<main id="top">
+<section class="s hero"><h1>Fly above it all.</h1><p>Cirrus Air flies daytime routes timed to the best light. The sky behind this text is rendered live, with real volumetric clouds. Scroll and watch a whole day pass, from sunrise to sunset.</p><span class="hint">Scroll to climb ↓</span></section>
+<section class="s r" id="cabin"><div class="panel"><h2>A cabin that feels like sky</h2><p>Large windows with electronic dimming, 40% more legroom than the usual economy seat, and cabin air refreshed every three minutes.</p></div></section>
+<section class="s"><div class="panel"><h2>Timed for the view</h2><p>Our morning flights leave just before sunrise and our evening flights land after sunset, so you get the best of the light on the way.</p></div></section>
+<section class="s" id="routes"><div class="grid3"><article><h3>Mumbai to Goa</h3><p>70 minutes, three flights a day.</p></article><article><h3>Delhi to Leh</h3><p>The Himalayas from your window seat.</p></article><article><h3>Bengaluru to Kochi</h3><p>Over the Western Ghats at sunset.</p></article></div></section>
+<section class="s" id="book"><div class="cta"><h2>Your window seat is waiting.</h2><a class="btn" href="mailto:fly@cirrus.example">Book a flight</a></div></section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
