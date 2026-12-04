@@ -35,7 +35,11 @@
     { id:"helios-solar", name:"Helios", cat:"SaaS & Product", desc:"A solar-farm page where scroll runs a full day, with sun-tracking panels and a live output readout.", tags:["3D","Sky","Energy"], c:["#0b1b2e","#ffc24d","#ffffff"], t:"Follows the sun" },
     { id:"shoal-ocean", name:"Shoal", cat:"Brand & Shop", desc:"A reef charity page with a 700-fish boids school that avoids your cursor, caustics and god rays.", tags:["3D","Boids","Ocean"], c:["#03324a","#ffb347","#eafcff"], t:"Swim with the reef" },
     { id:"velox-kinetic", name:"Velox", cat:"Brand & Shop", desc:"A running-shoe launch where scroll speed drives a warping tunnel with motion trails.", tags:["3D","Speed","Post-FX"], c:["#040404","#c8ff2e","#f6f6f0"], t:"Run faster" },
-    { id:"summit-topo", name:"Summit", cat:"SaaS & Product", desc:"A trail-map app page with a contour-line terrain shader and a scroll-driven trail flythrough.", tags:["3D","Terrain","Maps"], c:["#efe7d6","#e8590c","#2b2118"], t:"Read the mountain" }
+    { id:"summit-topo", name:"Summit", cat:"SaaS & Product", desc:"A trail-map app page with a contour-line terrain shader and a scroll-driven trail flythrough.", tags:["3D","Terrain","Maps"], c:["#efe7d6","#e8590c","#2b2118"], t:"Read the mountain" },
+    { id:"fizzo-cola", name:"Fizzo", cat:"Brand & Shop", desc:"A cola launch told as one long scroll: can drop, pop, fizz eruption, tumbling ice and a filling glass.", tags:["3D","Story","Cola"], c:["#240409","#ff2a3d","#fff6ee"], t:"Taste the pop" },
+    { id:"sunpress-juice", name:"Sunpress", cat:"Brand & Shop", desc:"Orange juice in five acts: the fruit rolls in, peels open, bursts into droplets and pours into a glass.", tags:["3D","Story","Juice"], c:["#ff9d1a","#3a1500","#fff4d6"], t:"Squeezed this morning" },
+    { id:"halo-audio", name:"Halo", cat:"Brand & Shop", desc:"Headphones that come apart with live labels, and visuals driven by a built-in Web Audio beat.", tags:["3D","Audio","Exploded"], c:["#07070b","#ff6a2b","#f4f1ee"], t:"Hear everything" },
+    { id:"aurelle-watch", name:"Aurelle", cat:"Brand & Shop", desc:"A mechanical watch that opens to eight meshing gears, a swinging balance wheel and rack-focus depth of field.", tags:["3D","Luxury","Gears"], c:["#07110d","#d9a441","#efe9dc"], t:"Time, by hand" }
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
