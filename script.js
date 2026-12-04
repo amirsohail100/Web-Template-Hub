@@ -30,6 +30,12 @@
     { id:"mercurio-liquid", name:"Mercurio", cat:"Brand & Shop", desc:"A perfume house with a full-screen raymarched liquid-metal background that follows your cursor.", tags:["3D","Raymarch","Luxury"], c:["#06070d","#9fd0ff","#f2f3fa"], t:"Liquid, remembered" },
     { id:"verdant-field", name:"Verdant", cat:"Brand & Shop", desc:"An eco-lodge page over 180,000 wind-blown grass blades, dusk mountains and fireflies.", tags:["3D","Nature","Dusk"], c:["#f2a066","#ffc77a","#fff7ea"], t:"Sleep where the grass sings" },
     { id:"nightgrid", name:"Nightgrid", cat:"SaaS & Product", desc:"A smart-city platform over a rainy neon city: 5,000 towers, reflective street and flying traffic.", tags:["3D","Cyber","City"], c:["#0a0420","#33e0ff","#f1ecff"], t:"City after dark" },
+    { id:"morphic-ai", name:"Morphic", cat:"SaaS & Product", desc:"An AI product page where 120,000 particles morph between four shapes as you pick a mode.", tags:["3D","Particles","AI"], c:["#05030f","#a78bff","#f0ecff"], t:"Changes shape" },
+    { id:"veil-atelier", name:"Veil", cat:"Brand & Shop", desc:"A couture atelier with a live cloth simulation you can poke with your cursor.", tags:["3D","Physics","Fashion"], c:["#e9e1d3","#7a1626","#2a1b18"], t:"Fabric, in motion" },
+    { id:"helios-solar", name:"Helios", cat:"SaaS & Product", desc:"A solar-farm page where scroll runs a full day, with sun-tracking panels and a live output readout.", tags:["3D","Sky","Energy"], c:["#0b1b2e","#ffc24d","#ffffff"], t:"Follows the sun" },
+    { id:"shoal-ocean", name:"Shoal", cat:"Brand & Shop", desc:"A reef charity page with a 700-fish boids school that avoids your cursor, caustics and god rays.", tags:["3D","Boids","Ocean"], c:["#03324a","#ffb347","#eafcff"], t:"Swim with the reef" },
+    { id:"velox-kinetic", name:"Velox", cat:"Brand & Shop", desc:"A running-shoe launch where scroll speed drives a warping tunnel with motion trails.", tags:["3D","Speed","Post-FX"], c:["#040404","#c8ff2e","#f6f6f0"], t:"Run faster" },
+    { id:"summit-topo", name:"Summit", cat:"SaaS & Product", desc:"A trail-map app page with a contour-line terrain shader and a scroll-driven trail flythrough.", tags:["3D","Terrain","Maps"], c:["#efe7d6","#e8590c","#2b2118"], t:"Read the mountain" }
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
