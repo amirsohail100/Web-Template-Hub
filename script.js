@@ -25,7 +25,6 @@
     { id:"tidal-retreat", name:"Tidal", cat:"Brand & Shop", desc:"An island resort page over a real-time GPU ocean, with boats, palms, birds and clouds.", tags:["3D","Travel","Ocean"], c:["#2f7fc4","#ffd9a0","#ffffff"], t:"Wake up on the water" },
     { id:"hexa-cloud", name:"Hexa", cat:"SaaS & Product", desc:"A cloud-compute page with 7,056 live hex towers that react to your mouse, clicks and three cluster scenarios.", tags:["3D","Interactive","Neon"], c:["#04060f","#4de8ff","#e8f3ff"], t:"Scales like a honeycomb" },
     { id:"prism-gallery", name:"Prism", cat:"Studio & Portfolio", desc:"A glass-art museum with real refractive, iridescent glass and chromatic aberration.", tags:["3D","Glass","Museum"], c:["#0b0a14","#ff7ad9","#f3f0ff"], t:"Light, bent" },
-
     { id:"ember-planet", name:"Pyra", cat:"3D & Sci-fi", desc:"A game launch page built around a procedural lava planet, with 9,000 asteroids, embers and bloom.", tags:["3D","Shader","Space"], c:["#030204","#ff5a1a","#fbeee4"], t:"Colonise a volcano" },
     { id:"mercurio-liquid", name:"Mercurio", cat:"Brand & Shop", desc:"A perfume house with a full-screen raymarched liquid-metal background that follows your cursor.", tags:["3D","Raymarch","Luxury"], c:["#06070d","#9fd0ff","#f2f3fa"], t:"Liquid, remembered" },
     { id:"verdant-field", name:"Verdant", cat:"Brand & Shop", desc:"An eco-lodge page over 180,000 wind-blown grass blades, dusk mountains and fireflies.", tags:["3D","Nature","Dusk"], c:["#f2a066","#ffc77a","#fff7ea"], t:"Sleep where the grass sings" },
@@ -39,7 +38,14 @@
     { id:"fizzo-cola", name:"Fizzo", cat:"Brand & Shop", desc:"A cola launch told as one long scroll: can drop, pop, fizz eruption, tumbling ice and a filling glass.", tags:["3D","Story","Cola"], c:["#240409","#ff2a3d","#fff6ee"], t:"Taste the pop" },
     { id:"sunpress-juice", name:"Sunpress", cat:"Brand & Shop", desc:"Orange juice in five acts: the fruit rolls in, peels open, bursts into droplets and pours into a glass.", tags:["3D","Story","Juice"], c:["#ff9d1a","#3a1500","#fff4d6"], t:"Squeezed this morning" },
     { id:"halo-audio", name:"Halo", cat:"Brand & Shop", desc:"Headphones that come apart with live labels, and visuals driven by a built-in Web Audio beat.", tags:["3D","Audio","Exploded"], c:["#07070b","#ff6a2b","#f4f1ee"], t:"Hear everything" },
-    { id:"aurelle-watch", name:"Aurelle", cat:"Brand & Shop", desc:"A mechanical watch that opens to eight meshing gears, a swinging balance wheel and rack-focus depth of field.", tags:["3D","Luxury","Gears"], c:["#07110d","#d9a441","#efe9dc"], t:"Time, by hand" }
+    { id:"aurelle-watch", name:"Aurelle", cat:"Brand & Shop", desc:"A mechanical watch that opens to eight meshing gears, a swinging balance wheel and rack-focus depth of field.", tags:["3D","Luxury","Gears"], c:["#07110d","#d9a441","#efe9dc"], t:"Time, by hand" },
+    { id:"aquor-ripple", name:"Aquor", cat:"Brand & Shop", desc:"A mineral water brand over a live GPU wave simulation. Touch the water and scroll to bring the rain.", tags:["3D","GPGPU","Water"], c:["#dff3fb","#1b8fb0","#0d2b3a"], t:"Still water, stirred" },
+    { id:"auralis-aurora", name:"Auralis", cat:"3D & Sci-fi", desc:"Northern-lights trips under 262,144 GPU particles flowing through a curl-noise field, mirrored in a lake.", tags:["3D","GPGPU","Aurora"], c:["#02050c","#4dffb0","#e9fff6"], t:"Chase the lights" },
+    { id:"cirrus-air", name:"Cirrus Air", cat:"Brand & Shop", desc:"An airline page flying through real volumetric clouds from sunrise to sunset.", tags:["3D","Raymarch","Sky"], c:["#7fb4e6","#ff8a3d","#ffffff"], t:"Fly above it all" },
+    { id:"infinita-fractal", name:"Infinita", cat:"3D & Sci-fi", desc:"A generative art museum with a live Mandelbulb that morphs as you scroll and dive in.", tags:["3D","Fractal","Art"], c:["#05020d","#c58bff","#f3ecff"], t:"Infinity, up close" },
+    { id:"orbita-satellite", name:"Orbita", cat:"3D & Sci-fi", desc:"Satellite internet with a procedural Earth, a 600-satellite mesh and live ground links.", tags:["3D","Planet","Space"], c:["#02040a","#4dd0ff","#e8f3ff"], t:"Internet from orbit" },
+    { id:"voltz-energy", name:"Voltz", cat:"Brand & Shop", desc:"An energy drink with 3D lettering, procedural lightning that follows your cursor, and a surge flash.", tags:["3D","Lightning","Energy"], c:["#050505","#ffe600","#f7f4e8"], t:"Charge on" },
+
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
