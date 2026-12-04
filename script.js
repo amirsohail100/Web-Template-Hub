@@ -16,12 +16,15 @@
     { id:"laocoon", name:"Laocoön", cat:"3D & Sci-fi", desc:"An interactive showcase of the Laocoön statue, rendered in 3D.", tags:["3D","Museum","Interactive"], c:["#121110","#d9c7a4","#f3ecdf"], t:"The statue" },
     { id:"orion-hologram", name:"Orion", cat:"3D & Sci-fi", desc:"A holographic assistant interface with glowing sci-fi typography.", tags:["Sci-fi","3D","Interface"], c:["#020a12","#27e1ff","#d9f9ff"], t:"Orion AI" },
     { id:"overload", name:"Overload", cat:"3D & Sci-fi", desc:"A reactor-core experience with heavy industrial type and 3D visuals.", tags:["Sci-fi","3D","Industrial"], c:["#0c0807","#ff4d2e","#fff0ea"], t:"Reactor core" },
-
     { id:"crumb-bakery", name:"Crumb & Co.", cat:"Brand & Shop", desc:"A warm bakery page with a menu filter, a three-step process and visiting hours.", tags:["Shop","Food","3D"], c:["#f6f0e4","#c2692a","#2a1d14"], t:"Slow-fermented bread" },
     { id:"northline", name:"Northline", cat:"Studio & Portfolio", desc:"An architecture studio site with a project list that updates a live detail panel.", tags:["Architecture","Portfolio","3D"], c:["#f2f2ee","#1b3dd9","#0a0a0a"], t:"Quiet buildings" },
     { id:"ledgerly", name:"Ledgerly", cat:"SaaS & Product", desc:"A dark personal-finance dashboard with tabs, a savings chart and goal trackers.", tags:["Dashboard","Finance","3D"], c:["#05060c","#7cf7d4","#e6ebf7"], t:"Know your money" },
     { id:"dev-malhotra", name:"Dev Malhotra", cat:"Studio & Portfolio", desc:"A bold music-producer site with a genre marquee, track list, count-up stats and a booking form.", tags:["Music","Personal","3D"], c:["#08080a","#ff3b1d","#f3f1ea"], t:"Dev Malhotra" },
-    { id:"brewzero", name:"Brew Zero", cat:"Brand & Shop", desc:"A cold-brew product launch where choosing a flavour re-colours the can and the page.", tags:["Product","Launch","3D"], c:["#0a0a0a","#e8b27a","#ffffff"], t:"Cold brew. Zero sugar." }
+    { id:"brewzero", name:"Brew Zero", cat:"Brand & Shop", desc:"A cold-brew product launch where choosing a flavour re-colours the can and the page.", tags:["Product","Launch","3D"], c:["#0a0a0a","#e8b27a","#ffffff"], t:"Cold brew. Zero sugar." },
+    { id:"nebula-atlas", name:"Nebula Atlas", cat:"3D & Sci-fi", desc:"A scroll-driven fly-through of a 70,000-star spiral galaxy, with bloom and a live progress meter.", tags:["3D","Space","Scroll"], c:["#02030a","#8aa4ff","#e9edff"], t:"Fly through a galaxy" },
+    { id:"tidal-retreat", name:"Tidal", cat:"Brand & Shop", desc:"An island resort page over a real-time GPU ocean, with boats, palms, birds and clouds.", tags:["3D","Travel","Ocean"], c:["#2f7fc4","#ffd9a0","#ffffff"], t:"Wake up on the water" },
+    { id:"hexa-cloud", name:"Hexa", cat:"SaaS & Product", desc:"A cloud-compute page with 7,056 live hex towers that react to your mouse, clicks and three cluster scenarios.", tags:["3D","Interactive","Neon"], c:["#04060f","#4de8ff","#e8f3ff"], t:"Scales like a honeycomb" },
+    { id:"prism-gallery", name:"Prism", cat:"Studio & Portfolio", desc:"A glass-art museum with real refractive, iridescent glass and chromatic aberration.", tags:["3D","Glass","Museum"], c:["#0b0a14","#ff7ad9","#f3f0ff"], t:"Light, bent" }
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
