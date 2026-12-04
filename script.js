@@ -45,14 +45,12 @@
     { id:"infinita-fractal", name:"Infinita", cat:"3D & Sci-fi", desc:"A generative art museum with a live Mandelbulb that morphs as you scroll and dive in.", tags:["3D","Fractal","Art"], c:["#05020d","#c58bff","#f3ecff"], t:"Infinity, up close" },
     { id:"orbita-satellite", name:"Orbita", cat:"3D & Sci-fi", desc:"Satellite internet with a procedural Earth, a 600-satellite mesh and live ground links.", tags:["3D","Planet","Space"], c:["#02040a","#4dd0ff","#e8f3ff"], t:"Internet from orbit" },
     { id:"voltz-energy", name:"Voltz", cat:"Brand & Shop", desc:"An energy drink with 3D lettering, procedural lightning that follows your cursor, and a surge flash.", tags:["3D","Lightning","Energy"], c:["#050505","#ffe600","#f7f4e8"], t:"Charge on" },
-
     { id:"dunmore-whisky", name:"Dunmore Reserve", cat:"Brand & Shop", desc:"An eighteen-year whisky with a studio-lit glass bottle that tilts and pours into a tumbler with an ice sphere.", tags:["3D","Product","Glass"], c:["#0a0604","#d9a441","#f3e6d3"], t:"Eighteen years in oak" },
     { id:"nova-phone", name:"Nova 15", cat:"Brand & Shop", desc:"A smartphone modelled part by part, with a live screen, a three-lens camera island and exploded internals.", tags:["3D","Product","Phone"], c:["#07080c","#7aa2ff","#f2f4f8"], t:"Nova 15" },
     { id:"kestrel-lens", name:"Kestrel 50", cat:"Brand & Shop", desc:"A camera lens you can slice open: seven glass elements, nine iris blades and a live f-number.", tags:["3D","Product","Optics"], c:["#0b0c0e","#ffb020","#eeeeea"], t:"Sharp wide open" },
     { id:"pebble-buds", name:"Pebble Buds", cat:"Brand & Shop", desc:"Earbuds in a hinged case that fly out, pull apart and show noise cancelling as live waveforms.", tags:["3D","Product","Audio"], c:["#0c1f22","#ff7a59","#eef7f5"], t:"Quiet, in your pocket" },
     { id:"rouge-atelier", name:"Rouge Atelier", cat:"Brand & Shop", desc:"A lipstick with a real twist mechanism that swipes a live-painted swatch, then fans out five shades.", tags:["3D","Product","Beauty"], c:["#f3dcd6","#b0123a","#3a1620"], t:"Colour, with weight" },
-    { id:"tideline-can", name:"Tideline", cat:"Brand & Shop", desc:"A scale-accurate aluminium can with a stay-on tab that opens, mist, running condensation and a flavour lineup.", tags:["3D","Product","Can"], c:["#0a3a4f","#7df0d4","#effcff"], t:"Cold, clear, fizzing" },
-
+    { id:"tideline-can", name:"Tideline", cat:"Brand & Shop", desc:"A scale-accurate aluminium can with a stay-on tab that opens, mist, running condensation and a flavour lineup.", tags:["3D","Product","Can"], c:["#0a3a4f","#7df0d4","#effcff"], t:"Cold, clear, fizzing" }
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
