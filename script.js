@@ -24,7 +24,12 @@
     { id:"nebula-atlas", name:"Nebula Atlas", cat:"3D & Sci-fi", desc:"A scroll-driven fly-through of a 70,000-star spiral galaxy, with bloom and a live progress meter.", tags:["3D","Space","Scroll"], c:["#02030a","#8aa4ff","#e9edff"], t:"Fly through a galaxy" },
     { id:"tidal-retreat", name:"Tidal", cat:"Brand & Shop", desc:"An island resort page over a real-time GPU ocean, with boats, palms, birds and clouds.", tags:["3D","Travel","Ocean"], c:["#2f7fc4","#ffd9a0","#ffffff"], t:"Wake up on the water" },
     { id:"hexa-cloud", name:"Hexa", cat:"SaaS & Product", desc:"A cloud-compute page with 7,056 live hex towers that react to your mouse, clicks and three cluster scenarios.", tags:["3D","Interactive","Neon"], c:["#04060f","#4de8ff","#e8f3ff"], t:"Scales like a honeycomb" },
-    { id:"prism-gallery", name:"Prism", cat:"Studio & Portfolio", desc:"A glass-art museum with real refractive, iridescent glass and chromatic aberration.", tags:["3D","Glass","Museum"], c:["#0b0a14","#ff7ad9","#f3f0ff"], t:"Light, bent" }
+    { id:"prism-gallery", name:"Prism", cat:"Studio & Portfolio", desc:"A glass-art museum with real refractive, iridescent glass and chromatic aberration.", tags:["3D","Glass","Museum"], c:["#0b0a14","#ff7ad9","#f3f0ff"], t:"Light, bent" },
+
+    { id:"ember-planet", name:"Pyra", cat:"3D & Sci-fi", desc:"A game launch page built around a procedural lava planet, with 9,000 asteroids, embers and bloom.", tags:["3D","Shader","Space"], c:["#030204","#ff5a1a","#fbeee4"], t:"Colonise a volcano" },
+    { id:"mercurio-liquid", name:"Mercurio", cat:"Brand & Shop", desc:"A perfume house with a full-screen raymarched liquid-metal background that follows your cursor.", tags:["3D","Raymarch","Luxury"], c:["#06070d","#9fd0ff","#f2f3fa"], t:"Liquid, remembered" },
+    { id:"verdant-field", name:"Verdant", cat:"Brand & Shop", desc:"An eco-lodge page over 180,000 wind-blown grass blades, dusk mountains and fireflies.", tags:["3D","Nature","Dusk"], c:["#f2a066","#ffc77a","#fff7ea"], t:"Sleep where the grass sings" },
+    { id:"nightgrid", name:"Nightgrid", cat:"SaaS & Product", desc:"A smart-city platform over a rainy neon city: 5,000 towers, reflective street and flying traffic.", tags:["3D","Cyber","City"], c:["#0a0420","#33e0ff","#f1ecff"], t:"City after dark" },
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
