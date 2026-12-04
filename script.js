@@ -15,7 +15,13 @@
     { id:"soda", name:"Diet Soda", cat:"Brand & Shop", desc:"A product launch page for a drink, with a 3D can and GSAP motion.", tags:["Product","3D","Launch"], c:["#0a0a0a","#ffffff","#ffffff"], t:"Pure zero" },
     { id:"laocoon", name:"Laocoön", cat:"3D & Sci-fi", desc:"An interactive showcase of the Laocoön statue, rendered in 3D.", tags:["3D","Museum","Interactive"], c:["#121110","#d9c7a4","#f3ecdf"], t:"The statue" },
     { id:"orion-hologram", name:"Orion", cat:"3D & Sci-fi", desc:"A holographic assistant interface with glowing sci-fi typography.", tags:["Sci-fi","3D","Interface"], c:["#020a12","#27e1ff","#d9f9ff"], t:"Orion AI" },
-    { id:"overload", name:"Overload", cat:"3D & Sci-fi", desc:"A reactor-core experience with heavy industrial type and 3D visuals.", tags:["Sci-fi","3D","Industrial"], c:["#0c0807","#ff4d2e","#fff0ea"], t:"Reactor core" }
+    { id:"overload", name:"Overload", cat:"3D & Sci-fi", desc:"A reactor-core experience with heavy industrial type and 3D visuals.", tags:["Sci-fi","3D","Industrial"], c:["#0c0807","#ff4d2e","#fff0ea"], t:"Reactor core" },
+
+    { id:"crumb-bakery", name:"Crumb & Co.", cat:"Brand & Shop", desc:"A warm bakery page with a menu filter, a three-step process and visiting hours.", tags:["Shop","Food","3D"], c:["#f6f0e4","#c2692a","#2a1d14"], t:"Slow-fermented bread" },
+    { id:"northline", name:"Northline", cat:"Studio & Portfolio", desc:"An architecture studio site with a project list that updates a live detail panel.", tags:["Architecture","Portfolio","3D"], c:["#f2f2ee","#1b3dd9","#0a0a0a"], t:"Quiet buildings" },
+    { id:"ledgerly", name:"Ledgerly", cat:"SaaS & Product", desc:"A dark personal-finance dashboard with tabs, a savings chart and goal trackers.", tags:["Dashboard","Finance","3D"], c:["#05060c","#7cf7d4","#e6ebf7"], t:"Know your money" },
+    { id:"dev-malhotra", name:"Dev Malhotra", cat:"Studio & Portfolio", desc:"A bold music-producer site with a genre marquee, track list, count-up stats and a booking form.", tags:["Music","Personal","3D"], c:["#08080a","#ff3b1d","#f3f1ea"], t:"Dev Malhotra" },
+    { id:"brewzero", name:"Brew Zero", cat:"Brand & Shop", desc:"A cold-brew product launch where choosing a flavour re-colours the can and the page.", tags:["Product","Launch","3D"], c:["#0a0a0a","#e8b27a","#ffffff"], t:"Cold brew. Zero sugar." }
   ];
   const $ = (s, r = document) => r.querySelector(s);
   const url = t => `templates/${t.id}/index.html`;
