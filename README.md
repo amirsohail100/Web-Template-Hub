@@ -1,21 +1,20 @@
 <div align="center">
 
-# 🌐 WEB-TEMPLATE-HUB
+<h1>🌐 WEB-TEMPLATE-HUB</h1>
 
-**Curated UI Template Showcase &amp; Copy-Ready Code Hub**
+<p><strong>Curated UI Template Showcase &amp; Copy-Ready Code Hub</strong></p>
 
-[![Status](https://img.shields.io/badge/Status-Active%20Catalog-22d3ee?style=for-the-badge)](#-template-catalog)
-[![Templates](https://img.shields.io/badge/UI%20Previews-51%20Visuals-38bdf8?style=for-the-badge)](#-template-catalog)
-[![Workflow](https://img.shields.io/badge/Commits-Atomic%20Per%20Asset-10b981?style=for-the-badge)](#-git-commit-protocol)
-[![License](https://img.shields.io/badge/License-MIT-818cf8?style=for-the-badge)](#-license)
+[![Status](https://img.shields.io/badge/status-active%20catalog-22d3ee?style=for-the-badge)](#template-gallery)
+[![Previews](https://img.shields.io/badge/UI%20previews-51%20templates-38bdf8?style=for-the-badge)](#template-gallery)
+[![Workflow](https://img.shields.io/badge/commits-atomic%20per%20asset-10b981?style=for-the-badge)](#git-commit-protocol)
+[![License](https://img.shields.io/badge/license-MIT-818cf8?style=for-the-badge)](#license)
 
 <p>
-  <a href="#-why-web-template-hub"><strong>Overview</strong></a> •
-  <a href="#-key-features"><strong>Features</strong></a> •
-  <a href="#-repository-architecture"><strong>Architecture</strong></a> •
-  <a href="#-template-catalog"><strong>Visual Gallery</strong></a> •
-  <a href="#-quick-start"><strong>Quick Start</strong></a> •
-  <a href="#-git-commit-protocol"><strong>Git Workflow</strong></a>
+  <a href="#why-web-template-hub">Overview</a> •
+  <a href="#template-gallery">Template Gallery</a> •
+  <a href="#repository-architecture">Architecture</a> •
+  <a href="#quick-start">Quick Start</a> •
+  <a href="#git-commit-protocol">Git Protocol</a>
 </p>
 
 </div>
@@ -24,23 +23,343 @@
 
 ## 🎯 Why WEB-TEMPLATE-HUB?
 
-Most template repositories are just messy dumps of unorganized HTML files. **`WEB-TEMPLATE-HUB`** is engineered as a **high-speed visual library** where developers and designers can:
+Most template repositories are messy dumps of unorganized HTML files. **`WEB-TEMPLATE-HUB`** is structured as a **visual-first UI library** where developers and designers can:
 
-* **Spot the Vibe Instantly:** Every template renders its home-screen preview directly in the catalog before you even open a line of code.
-* **Zero-Friction Integration:** Clean, modular HTML/CSS/JS structures inside `templates/` designed to be dropped directly into your projects.
-* **Audit-Friendly Version Control:** Every single UI asset is committed atomically for crystal-clear Git history and effortless rollbacks.
+* **Compare Designs Visually:** Browse a clean 3-column showcase grid before opening a single line of code.
+* **Copy &amp; Ship Faster:** Every preview maps 1:1 to a modular source bundle inside `templates/`.
+* **Maintain Clean History:** Each UI preview asset is tracked atomically for transparent Git logs and easy rollbacks.
 
 ---
 
-## ✨ Key Features
+## 🖼️ Template Gallery
 
-| Feature | Description |
-| :--- | :--- |
-| **🖼️ Visual-First Gallery** | Direct inline PNG previews mapped 1:1 with template keys right inside GitHub. |
-| **⚡ Copy-Ready Code** | Self-contained layouts ready for rapid prototyping or production customization. |
-| **🎨 Diverse Design Systems** | Covers SaaS, Luxury, 3D/WebGL, AI/Tech, E-Commerce, Portfolios, and Creative Studios. |
-| **🧱 Atomic Git Architecture** | Clean commit logs (`feat(assets): add home UI preview for <name>`) for scalable asset management. |
-| **🌗 Modern UI Standards** | Built with responsive grids, dark/light aesthetics, typography hierarchy, and interactive motion. |
+### 🚀 Tech, SaaS, AI &amp; Infrastructure
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/ascend/"><img src="assets/ascendUI.png" width="100%" alt="ascend UI preview" /></a><br />
+      <strong><code>ascend</code></strong><br />
+      <sub>SaaS / Growth Platform</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/flowstate/"><img src="assets/flowstateUI.png" width="100%" alt="flowstate UI preview" /></a><br />
+      <strong><code>flowstate</code></strong><br />
+      <sub>Productivity / Workspace</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/focusforge/"><img src="assets/focusforgeUI.png" width="100%" alt="focusforge UI preview" /></a><br />
+      <strong><code>focusforge</code></strong><br />
+      <sub>Focus / Deep-Work Utility</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/hexa-cloud/"><img src="assets/hexa-cloudUI.png" width="100%" alt="hexa-cloud UI preview" /></a><br />
+      <strong><code>hexa-cloud</code></strong><br />
+      <sub>Cloud / Infrastructure</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/ledgerly/"><img src="assets/ledgerlyUI.png" width="100%" alt="ledgerly UI preview" /></a><br />
+      <strong><code>ledgerly</code></strong><br />
+      <sub>FinTech / Ledger Dashboard</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/loopstack/"><img src="assets/loopstackUI.png" width="100%" alt="loopstack UI preview" /></a><br />
+      <strong><code>loopstack</code></strong><br />
+      <sub>DevTools / Automation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/morphic-ai/"><img src="assets/morphic-aiUI.png" width="100%" alt="morphic-ai UI preview" /></a><br />
+      <strong><code>morphic-ai</code></strong><br />
+      <sub>AI / Next-Gen Product Landing</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/nightgrid/"><img src="assets/nightgridUI.png" width="100%" alt="nightgrid UI preview" /></a><br />
+      <strong><code>nightgrid</code></strong><br />
+      <sub>Dark HUD / Tactical Grid</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/northline/"><img src="assets/northlineUI.png" width="100%" alt="northline UI preview" /></a><br />
+      <strong><code>northline</code></strong><br />
+      <sub>Navigation / Logistics</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/overload/"><img src="assets/overloadUI.png" width="100%" alt="overload UI preview" /></a><br />
+      <strong><code>overload</code></strong><br />
+      <sub>High-Contrast / Gaming Tech</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/voltz-energy/"><img src="assets/voltz-energyUI.png" width="100%" alt="voltz-energy UI preview" /></a><br />
+      <strong><code>voltz-energy</code></strong><br />
+      <sub>Clean Energy / EV Platform</sub>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <sub><em>More Tech UIs coming soon...</em></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌌 3D, Motion, Space &amp; Experimental
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/aquor-ripple/"><img src="assets/aquor-rippleUI.png" width="100%" alt="aquor-ripple UI preview" /></a><br />
+      <strong><code>aquor-ripple</code></strong><br />
+      <sub>Fluid / Ripple Motion UI</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/auralis-aurora/"><img src="assets/auralis-auroraUI.png" width="100%" alt="auralis-aurora UI preview" /></a><br />
+      <strong><code>auralis-aurora</code></strong><br />
+      <sub>Atmospheric / Aurora Gradient</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/ember-planet/"><img src="assets/ember-planetUI.png" width="100%" alt="ember-planet UI preview" /></a><br />
+      <strong><code>ember-planet</code></strong><br />
+      <sub>Sci-Fi / 3D Planetary Hero</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/gravity/"><img src="assets/gravityUI.png" width="100%" alt="gravity UI preview" /></a><br />
+      <strong><code>gravity</code></strong><br />
+      <sub>Kinetic / Physics Landing</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/infinita-fractal/"><img src="assets/infinita-fractalUI.png" width="100%" alt="infinita-fractal UI preview" /></a><br />
+      <strong><code>infinita-fractal</code></strong><br />
+      <sub>Generative / Fractal Visuals</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/mercurio-liquid/"><img src="assets/mercurio-liquidUI.png" width="100%" alt="mercurio-liquid UI preview" /></a><br />
+      <strong><code>mercurio-liquid</code></strong><br />
+      <sub>Liquid Shader / Metallic UI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/nebula-atlas/"><img src="assets/nebula-atlasUI.png" width="100%" alt="nebula-atlas UI preview" /></a><br />
+      <strong><code>nebula-atlas</code></strong><br />
+      <sub>Space / Interactive Data Atlas</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/orbit/"><img src="assets/orbitUI.png" width="100%" alt="orbit UI preview" /></a><br />
+      <strong><code>orbit</code></strong><br />
+      <sub>Minimal Orbital Geometry</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/orbita-satellite/"><img src="assets/orbita-satelliteUI.png" width="100%" alt="orbita-satellite UI preview" /></a><br />
+      <strong><code>orbita-satellite</code></strong><br />
+      <sub>Telemetry / Aerospace HUD</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/orion-hologram/"><img src="assets/orion-hologramUI.png" width="100%" alt="orion-hologram UI preview" /></a><br />
+      <strong><code>orion-hologram</code></strong><br />
+      <sub>Holographic Showcase</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/spaceedu-hero/"><img src="assets/spaceedu-heroUI.png" width="100%" alt="spaceedu-hero UI preview" /></a><br />
+      <strong><code>spaceedu-hero</code></strong><br />
+      <sub>EdTech / Astronomy Hero</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/velox-kinetic/"><img src="assets/velox-kineticUI.png" width="100%" alt="velox-kinetic UI preview" /></a><br />
+      <strong><code>velox-kinetic</code></strong><br />
+      <sub>High-Speed / Kinetic Brand</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛍️ E-Commerce, Hardware &amp; Lifestyle Brands
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/aurelle-watch/"><img src="assets/aurelle-watchUI.png" width="100%" alt="aurelle-watch UI preview" /></a><br />
+      <strong><code>aurelle-watch</code></strong><br />
+      <sub>Luxury / Horology Showcase</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/brewzero/"><img src="assets/brewzeroUI.png" width="100%" alt="brewzero UI preview" /></a><br />
+      <strong><code>brewzero</code></strong><br />
+      <sub>Craft Beverage / Modern Retail</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/cirrus-air/"><img src="assets/cirrus-airUI.png" width="100%" alt="cirrus-air UI preview" /></a><br />
+      <strong><code>cirrus-air</code></strong><br />
+      <sub>Clean / Aviation &amp; Lifestyle</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/crumb-bakery/"><img src="assets/crumb-bakeryUI.png" width="100%" alt="crumb-bakery UI preview" /></a><br />
+      <strong><code>crumb-bakery</code></strong><br />
+      <sub>Artisanal / Food Storefront</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/dunmore-whisky/"><img src="assets/dunmore-whiskyUI.png" width="100%" alt="dunmore-whisky UI preview" /></a><br />
+      <strong><code>dunmore-whisky</code></strong><br />
+      <sub>Heritage / Spirits Brand</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/fizzo-cola/"><img src="assets/fizzo-colaUI.png" width="100%" alt="fizzo-cola UI preview" /></a><br />
+      <strong><code>fizzo-cola</code></strong><br />
+      <sub>Bold / Consumer Beverage</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/halo-audio/"><img src="assets/halo-audioUI.png" width="100%" alt="halo-audio UI preview" /></a><br />
+      <strong><code>halo-audio</code></strong><br />
+      <sub>Audio Hardware / Acoustics</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/kestrel-lens/"><img src="assets/kestrel-lensUI.png" width="100%" alt="kestrel-lens UI preview" /></a><br />
+      <strong><code>kestrel-lens</code></strong><br />
+      <sub>Optics / Camera Hardware</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/lumora/"><img src="assets/lumoraUI.png" width="100%" alt="lumora UI preview" /></a><br />
+      <strong><code>lumora</code></strong><br />
+      <sub>Smart Lighting / Product UI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/nova-phone/"><img src="assets/nova-phoneUI.png" width="100%" alt="nova-phone UI preview" /></a><br />
+      <strong><code>nova-phone</code></strong><br />
+      <sub>Mobile Hardware Launch</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/pebble-buds/"><img src="assets/pebble-budsUI.png" width="100%" alt="pebble-buds UI preview" /></a><br />
+      <strong><code>pebble-buds</code></strong><br />
+      <sub>Wearables / Audio E-Commerce</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/soda/"><img src="assets/sodaUI.png" width="100%" alt="soda UI preview" /></a><br />
+      <strong><code>soda</code></strong><br />
+      <sub>Pop / Vibrant Beverage UI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/sunpress-juice/"><img src="assets/sunpress-juiceUI.png" width="100%" alt="sunpress-juice UI preview" /></a><br />
+      <strong><code>sunpress-juice</code></strong><br />
+      <sub>Fresh / D2C Storefront</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/tideline-can/"><img src="assets/tideline-canUI.png" width="100%" alt="tideline-can UI preview" /></a><br />
+      <strong><code>tideline-can</code></strong><br />
+      <sub>Packaging / Product Launch</sub>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <sub><em>More Brands coming soon...</em></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🎨 Portfolios, Studios, Editorial &amp; Nature
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/dev-malhotra/"><img src="assets/dev-malhotraUI.png" width="100%" alt="dev-malhotra UI preview" /></a><br />
+      <strong><code>dev-malhotra</code></strong><br />
+      <sub>Developer Portfolio</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/kilnco/"><img src="assets/kilncoUI.png" width="100%" alt="kilnco UI preview" /></a><br />
+      <strong><code>kilnco</code></strong><br />
+      <sub>Craft / Ceramics Studio</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/kimi-site/"><img src="assets/kimi-siteUI.png" width="100%" alt="kimi-site UI preview" /></a><br />
+      <strong><code>kimi-site</code></strong><br />
+      <sub>Personal / Editorial Web</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/laocoon/"><img src="assets/laocoonUI.png" width="100%" alt="laocoon UI preview" /></a><br />
+      <strong><code>laocoon</code></strong><br />
+      <sub>Sculpture / Museum Gallery</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/marcus-vane/"><img src="assets/marcus-vaneUI.png" width="100%" alt="marcus-vane UI preview" /></a><br />
+      <strong><code>marcus-vane</code></strong><br />
+      <sub>Creative Director Bio</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/prism-gallery/"><img src="assets/prism-galleryUI.png" width="100%" alt="prism-gallery UI preview" /></a><br />
+      <strong><code>prism-gallery</code></strong><br />
+      <sub>Gallery / Media Masonry Grid</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/rouge-atelier/"><img src="assets/rouge-atelierUI.png" width="100%" alt="rouge-atelier UI preview" /></a><br />
+      <strong><code>rouge-atelier</code></strong><br />
+      <sub>Fashion / Luxury Atelier</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/shoal-ocean/"><img src="assets/shoal-oceanUI.png" width="100%" alt="shoal-ocean UI preview" /></a><br />
+      <strong><code>shoal-ocean</code></strong><br />
+      <sub>Marine / Ocean Conservation</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/summit-topo/"><img src="assets/summit-topoUI.png" width="100%" alt="summit-topo UI preview" /></a><br />
+      <strong><code>summit-topo</code></strong><br />
+      <sub>Outdoor / Topographic</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/tidal-retreat/"><img src="assets/tidal-retreatUI.png" width="100%" alt="tidal-retreat UI preview" /></a><br />
+      <strong><code>tidal-retreat</code></strong><br />
+      <sub>Hospitality / Coastal Resort</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/veil-atelier/"><img src="assets/veil-atelierUI.png" width="100%" alt="veil-atelier UI preview" /></a><br />
+      <strong><code>veil-atelier</code></strong><br />
+      <sub>Monochrome / Minimal Studio</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/verdant-field/"><img src="assets/verdant-fieldUI.png" width="100%" alt="verdant-field UI preview" /></a><br />
+      <strong><code>verdant-field</code></strong><br />
+      <sub>Eco / Agri-Tech Landscape</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/home-ui-1/"><img src="assets/HomeUI1.png" width="100%" alt="HomeUI1 preview" /></a><br />
+      <strong><code>home-ui-1</code></strong><br />
+      <sub>General Home Concept 01</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="templates/home-ui-2/"><img src="assets/HomeUI2.png" width="100%" alt="HomeUI2 preview" /></a><br />
+      <strong><code>home-ui-2</code></strong><br />
+      <sub>General Home Concept 02</sub>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <sub><em>More Studios coming soon...</em></sub>
+    </td>
+  </tr>
+</table>
+
+> **Asset Verification Note:** Please verify exact file casing for `verdant-fieldUI.png` and `voltz-energyUI.png` against your local `assets/` directory so their inline previews load cleanly on case-sensitive servers (Linux/GitHub).
 
 ---
 
@@ -53,7 +372,7 @@ WEB-TEMPLATE-HUB/
 │   ├── aurelle-watchUI.png     # Luxury / Horology concept
 │   ├── morphic-aiUI.png        # AI / Neural product concept
 │   ├── nightgridUI.png         # Dark HUD / Dashboard concept
-│   └── ...                     # (Full visual gallery below)
+│   └── ...                     # (Full visual gallery above)
 ├── 📂 templates/               # Copy-ready template source bundles
 │   └── <template-key>/         # HTML, CSS, JS assets per template
 ├── 📄 README.md                # Master documentation & visual gallery
@@ -62,89 +381,10 @@ WEB-TEMPLATE-HUB/
 
 ---
 
-## 📚 Template Catalog
-
-All **51** UI previews are displayed directly below, categorized by domain and design vibe for instant visual comparison.
-
-### 🚀 Tech, SaaS, AI &amp; Infrastructure
-
-| # | Template Key | Visual Preview | Aesthetic / Focus |
-| :-: | :--- | :---: | :--- |
-| 01 | `ascend` | <img src="assets/ascendUI.png" alt="ascend UI preview" width="260" /> | SaaS / Growth platform |
-| 02 | `flowstate` | <img src="assets/flowstateUI.png" alt="flowstate UI preview" width="260" /> | Productivity / Workspace |
-| 03 | `focusforge` | <img src="assets/focusforgeUI.png" alt="focusforge UI preview" width="260" /> | Focus / Deep-work utility |
-| 04 | `hexa-cloud` | <img src="assets/hexa-cloudUI.png" alt="hexa-cloud UI preview" width="260" /> | Cloud / Infrastructure |
-| 05 | `ledgerly` | <img src="assets/ledgerlyUI.png" alt="ledgerly UI preview" width="260" /> | FinTech / Ledger dashboard |
-| 06 | `loopstack` | <img src="assets/loopstackUI.png" alt="loopstack UI preview" width="260" /> | DevTools / Automation |
-| 07 | `morphic-ai` | <img src="assets/morphic-aiUI.png" alt="morphic-ai UI preview" width="260" /> | AI / Next-gen product landing |
-| 08 | `nightgrid` | <img src="assets/nightgridUI.png" alt="nightgrid UI preview" width="260" /> | Dark HUD / Tactical grid |
-| 09 | `northline` | <img src="assets/northlineUI.png" alt="northline UI preview" width="260" /> | Navigation / Logistics |
-| 10 | `overload` | <img src="assets/overloadUI.png" alt="overload UI preview" width="260" /> | High-contrast / Gaming tech |
-| 11 | `voltz-energy` | <img src="assets/voltz-energyUI.png" alt="voltz-energy UI preview" width="260" /> | Clean Energy / EV platform |
-
-### 🌌 3D, Motion, Space &amp; Experimental
-
-| # | Template Key | Visual Preview | Aesthetic / Focus |
-| :-: | :--- | :---: | :--- |
-| 12 | `aquor-ripple` | <img src="assets/aquor-rippleUI.png" alt="aquor-ripple UI preview" width="260" /> | Fluid / Ripple motion UI |
-| 13 | `auralis-aurora` | <img src="assets/auralis-auroraUI.png" alt="auralis-aurora UI preview" width="260" /> | Atmospheric / Aurora gradient |
-| 14 | `ember-planet` | <img src="assets/ember-planetUI.png" alt="ember-planet UI preview" width="260" /> | Sci-fi / 3D planetary hero |
-| 15 | `gravity` | <img src="assets/gravityUI.png" alt="gravity UI preview" width="260" /> | Kinetic / Physics landing |
-| 16 | `infinita-fractal` | <img src="assets/infinita-fractalUI.png" alt="infinita-fractal UI preview" width="260" /> | Generative / Fractal visuals |
-| 17 | `mercurio-liquid` | <img src="assets/mercurio-liquidUI.png" alt="mercurio-liquid UI preview" width="260" /> | Liquid shader / Metallic UI |
-| 18 | `nebula-atlas` | <img src="assets/nebula-atlasUI.png" alt="nebula-atlas UI preview" width="260" /> | Space / Interactive data atlas |
-| 19 | `orbit` | <img src="assets/orbitUI.png" alt="orbit UI preview" width="260" /> | Minimal orbital geometry |
-| 20 | `orbita-satellite` | <img src="assets/orbita-satelliteUI.png" alt="orbita-satellite UI preview" width="260" /> | Telemetry / Aerospace HUD |
-| 21 | `orion-hologram` | <img src="assets/orion-hologramUI.png" alt="orion-hologram UI preview" width="260" /> | Holographic showcase |
-| 22 | `spaceedu-hero` | <img src="assets/spaceedu-heroUI.png" alt="spaceedu-hero UI preview" width="260" /> | EdTech / Astronomy hero |
-| 23 | `velox-kinetic` | <img src="assets/velox-kineticUI.png" alt="velox-kinetic UI preview" width="260" /> | High-speed / Kinetic brand |
-
-### 🛍️ E-Commerce, Hardware &amp; Lifestyle Brands
-
-| # | Template Key | Visual Preview | Aesthetic / Focus |
-| :-: | :--- | :---: | :--- |
-| 24 | `aurelle-watch` | <img src="assets/aurelle-watchUI.png" alt="aurelle-watch UI preview" width="260" /> | Luxury / Horology showcase |
-| 25 | `brewzero` | <img src="assets/brewzeroUI.png" alt="brewzero UI preview" width="260" /> | Craft beverage / Modern retail |
-| 26 | `cirrus-air` | <img src="assets/cirrus-airUI.png" alt="cirrus-air UI preview" width="260" /> | Clean / Aviation &amp; lifestyle |
-| 27 | `crumb-bakery` | <img src="assets/crumb-bakeryUI.png" alt="crumb-bakery UI preview" width="260" /> | Artisanal / Food storefront |
-| 28 | `dunmore-whisky` | <img src="assets/dunmore-whiskyUI.png" alt="dunmore-whisky UI preview" width="260" /> | Heritage / Spirits brand |
-| 29 | `fizzo-cola` | <img src="assets/fizzo-colaUI.png" alt="fizzo-cola UI preview" width="260" /> | Bold / Consumer beverage |
-| 30 | `halo-audio` | <img src="assets/halo-audioUI.png" alt="halo-audio UI preview" width="260" /> | Audio hardware / Acoustics |
-| 31 | `kestrel-lens` | <img src="assets/kestrel-lensUI.png" alt="kestrel-lens UI preview" width="260" /> | Optics / Camera hardware |
-| 32 | `lumora` | <img src="assets/lumoraUI.png" alt="lumora UI preview" width="260" /> | Smart lighting / Product UI |
-| 33 | `nova-phone` | <img src="assets/nova-phoneUI.png" alt="nova-phone UI preview" width="260" /> | Mobile hardware launch |
-| 34 | `pebble-buds` | <img src="assets/pebble-budsUI.png" alt="pebble-buds UI preview" width="260" /> | Wearables / Audio e-commerce |
-| 35 | `soda` | <img src="assets/sodaUI.png" alt="soda UI preview" width="260" /> | Pop / Vibrant beverage UI |
-| 36 | `sunpress-juice` | <img src="assets/sunpress-juiceUI.png" alt="sunpress-juice UI preview" width="260" /> | Fresh / D2C storefront |
-| 37 | `tideline-can` | <img src="assets/tideline-canUI.png" alt="tideline-can UI preview" width="260" /> | Packaging / Product launch |
-
-### 🎨 Portfolios, Studios, Editorial &amp; Nature
-
-| # | Template Key | Visual Preview | Aesthetic / Focus |
-| :-: | :--- | :---: | :--- |
-| 38 | `dev-malhotra` | <img src="assets/dev-malhotraUI.png" alt="dev-malhotra UI preview" width="260" /> | Developer portfolio |
-| 39 | `kilnco` | <img src="assets/kilncoUI.png" alt="kilnco UI preview" width="260" /> | Craft / Ceramics studio |
-| 40 | `kimi-site` | <img src="assets/kimi-siteUI.png" alt="kimi-site UI preview" width="260" /> | Personal / Editorial web |
-| 41 | `laocoon` | <img src="assets/laocoonUI.png" alt="laocoon UI preview" width="260" /> | Sculpture / Museum gallery |
-| 42 | `marcus-vane` | <img src="assets/marcus-vaneUI.png" alt="marcus-vane UI preview" width="260" /> | Creative director bio |
-| 43 | `prism-gallery` | <img src="assets/prism-galleryUI.png" alt="prism-gallery UI preview" width="260" /> | Gallery / Media masonry grid |
-| 44 | `rouge-atelier` | <img src="assets/rouge-atelierUI.png" alt="rouge-atelier UI preview" width="260" /> | Fashion / Luxury atelier |
-| 45 | `shoal-ocean` | <img src="assets/shoal-oceanUI.png" alt="shoal-ocean UI preview" width="260" /> | Marine / Ocean conservation |
-| 46 | `summit-topo` | <img src="assets/summit-topoUI.png" alt="summit-topo UI preview" width="260" /> | Outdoor / Topographic |
-| 47 | `tidal-retreat` | <img src="assets/tidal-retreatUI.png" alt="tidal-retreat UI preview" width="260" /> | Hospitality / Coastal resort |
-| 48 | `veil-atelier` | <img src="assets/veil-atelierUI.png" alt="veil-atelier UI preview" width="260" /> | Monochrome / Minimal studio |
-| 49 | `verdant-field` | <img src="assets/verdant-fieldUI.png" alt="verdant-field UI preview" width="260" /> | Eco / Agri-tech landscape |
-| 50 | `home-ui-1` | <img src="assets/HomeUI1.png" alt="HomeUI1 preview" width="260" /> | General home concept 01 |
-| 51 | `home-ui-2` | <img src="assets/HomeUI2.png" alt="HomeUI2 preview" width="260" /> | General home concept 02 |
-
-> **Asset Verification Note:** Please verify exact file casing for `verdant-fieldUI.png` and `voltz-energyUI.png` against your local `assets/` directory so their inline previews load cleanly on case-sensitive servers (Linux/GitHub).
-
----
-
 ## ⚡ Quick Start
 
-1. **Explore** the visual gallery in the [Template Catalog](#-template-catalog) above.
-2. **Locate** the matching source folder inside `templates/<template-key>/`.
+1. **Explore** the 3-column visual gallery in the [Template Gallery](#-template-gallery) above.
+2. **Click** any preview card (or navigate to `templates/<template-key>/`) to open its source files.
 3. **Copy** the HTML/CSS/JS bundle into your own web project.
 4. **Customize** text, brand colors, and media paths—and ship!
 
@@ -159,6 +399,7 @@ git add "assets/<template-key>UI.png" && git commit -m "feat(assets): add home U
 ```
 
 **Prefix Convention:**
+
 * `feat(assets):` — Adding a new template UI preview screenshot.
 * `feat(template):` — Adding or updating source code inside `templates/`.
 * `docs:` — Updating `README.md` or catalog documentation.
@@ -169,7 +410,7 @@ git add "assets/<template-key>UI.png" && git commit -m "feat(assets): add home U
 ## 🗺️ Roadmap
 
 - [x] Curate and commit 51+ home UI preview assets (`assets/`).
-- [x] Upgrade `README.md` to a direct visual preview gallery.
+- [x] Upgrade `README.md` to a 3-column visual card gallery.
 - [ ] Populate full copy-ready source bundles inside `templates/`.
 - [ ] Add live preview links &amp; interactive search/filter web UI.
 - [ ] Add one-click "Copy Code" functionality with toast notifications.
