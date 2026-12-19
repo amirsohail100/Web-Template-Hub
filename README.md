@@ -1,119 +1,186 @@
 <div align="center">
 
-# WEB-TEMPLATE-HUB
+<!-- Animated/Styled Header -->
+<h1>WEB-TEMPLATE-HUB</h1>
 
-**Curated UI Template Showcase &amp; Copy-Ready Code Hub**
+<p><strong>A Visual-First, Copy-Ready Modern Web UI Template Ecosystem</strong></p>
 
-[![Status](https://img.shields.io/badge/status-active%20catalog-22d3ee?style=for-the-badge)](#template-catalog)
-[![Assets](https://img.shields.io/badge/UI%20previews-PNG%20tracked-38bdf8?style=for-the-badge)](#repository-structure)
-[![Workflow](https://img.shields.io/badge/commits-atomic%20per%20asset-10b981?style=for-the-badge)](#git-workflow)
-[![License](https://img.shields.io/badge/license-MIT-818cf8?style=for-the-badge)](#license)
+<p>
+  <a href="#-template-catalog"><img src="https://img.shields.io/badge/Templates-51%20Curated%20UIs-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Templates" /></a>
+  <a href="#-key-features"><img src="https://img.shields.io/badge/Workflow-Copy--Paste%20Ready-10b981?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Workflow" /></a>
+  <a href="#-repository-architecture"><img src="https://img.shields.io/badge/Assets-PNG%20Previews%20Tracked-8b5cf6?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Assets" /></a>
+  <a href="#-git-commit-protocol"><img src="https://img.shields.io/badge/Git%20History-Atomic%20Commits-f59e0b?style=for-the-badge&logo=git&logoColor=white" alt="Git History" /></a>
+  <a href="#-license"><img src="https://img.shields.io/badge/License-MIT-ef4444?style=for-the-badge" alt="License" /></a>
+</p>
 
-Visual home-screen previews paired with reusable templates so users can inspect a layout, pick a concept, and copy template code directly into their own builds.
+<p>
+  <a href="#-key-features">Features</a> •
+  <a href="#-repository-architecture">Architecture</a> •
+  <a href="#-template-catalog">51+ Catalog</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-git-commit-protocol">Git Protocol</a> •
+  <a href="#-roadmap">Roadmap</a>
+</p>
 
 </div>
 
 ---
 
-## Overview
+## 🎯 Why WEB-TEMPLATE-HUB?
 
-`WEB-TEMPLATE-HUB` is designed as a visual-first template library rather than a plain file dump:
+Most template repositories are just messy dumps of unorganized HTML files. **`WEB-TEMPLATE-HUB`** is engineered as a **high-speed visual library** where developers and designers can:
 
-* **Instant Visual Triage:** Every template maps to a dedicated `assets/*UI.png` home-screen capture for fast comparison.
-* **Copy-Ready Architecture:** Pair `assets/` previews with their corresponding source bundles inside `templates/`.
-* **Clean History:** Each preview and documentation update is tracked in atomic commits for easy auditing and rollbacks.
+- **Spot the Vibe Instantly:** Every template has a dedicated home-screen capture (`assets/*UI.png`) before you even open a line of code.
+- **Zero-Friction Integration:** Clean, modular HTML/CSS/JS structures inside `templates/` designed to be dropped directly into your projects.
+- **Audit-Friendly Version Control:** Every single UI asset is committed atomically for crystal-clear Git history and effortless rollbacks.
 
 ---
 
-## Repository Structure
+## ✨ Key Features
+
+| Feature | Description |
+| :--- | :--- |
+| **🖼️ Visual-First Indexing** | High-resolution PNG previews mapped 1:1 with template keys. |
+| **⚡ Copy-Ready Code** | Self-contained layouts ready for rapid prototyping or production customization. |
+| **🎨 Diverse Design Systems** | Covers SaaS, Luxury, 3D/WebGL, AI/Tech, E-Commerce, Portfolios, and Creative Studios. |
+| **🧱 Atomic Git Architecture** | Clean commit logs (`feat(assets): add home UI preview for <name>`) for scalable asset management. |
+| **🌗 Modern UI Standards** | Built with responsive grids, dark/light aesthetics, typography hierarchy, and interactive motion. |
+
+---
+
+## 🏗️ Repository Architecture
 
 ```text
 WEB-TEMPLATE-HUB/
-├── assets/          # Home UI preview screenshots (*UI.png, HomeUI*.png)
-├── templates/       # Reusable template source files & code snippets
-└── README.md        # Hub documentation and visual index
+├── 📂 assets/                  # Dedicated Home UI visual captures (51+ PNGs)
+│   ├── aquor-rippleUI.png      # Fluid / Motion concept
+│   ├── aurelle-watchUI.png     # Luxury / Horology concept
+│   ├── morphic-aiUI.png        # AI / Neural product concept
+│   ├── nightgridUI.png         # Dark HUD / Dashboard concept
+│   └── ...                     # (Full index mapped below)
+├── 📂 templates/               # Copy-ready template source bundles
+│   └── <template-key>/         # HTML, CSS, JS assets per template
+├── 📄 README.md                # Master documentation & visual catalog
+└── 📄 LICENSE                  # MIT License
 ```
 
 ---
 
-## Template Catalog
+## 📚 Template Catalog
 
-| # | Template Key | Preview Asset | Domain / Vibe |
-| :- | :--- | :--- | :--- |
-| 01 | `aquor-ripple` | `assets/aquor-rippleUI.png` | Fluid / motion UI |
-| 02 | `ascend` | `assets/ascendUI.png` | SaaS / growth |
-| 03 | `auralis-aurora` | `assets/auralis-auroraUI.png` | Atmospheric / editorial |
-| 04 | `aurelle-watch` | `assets/aurelle-watchUI.png` | Luxury / horology |
-| 05 | `brewzero` | `assets/brewzeroUI.png` | Beverage / modern retail |
-| 06 | `cirrus-air` | `assets/cirrus-airUI.png` | Clean / travel &amp; lifestyle |
-| 07 | `crumb-bakery` | `assets/crumb-bakeryUI.png` | Artisanal / food storefront |
-| 08 | `dev-malhotra` | `assets/dev-malhotraUI.png` | Developer portfolio |
-| 09 | `dunmore-whisky` | `assets/dunmore-whiskyUI.png` | Heritage / spirits brand |
-| 10 | `ember-planet` | `assets/ember-planetUI.png` | Sci-fi / 3D concept |
-| 11 | `fizzo-cola` | `assets/fizzo-colaUI.png` | Bold / consumer beverage |
-| 12 | `flowstate` | `assets/flowstateUI.png` | Productivity / workspace |
-| 13 | `focusforge` | `assets/focusforgeUI.png` | Focus / utility app |
-| 14 | `gravity` | `assets/gravityUI.png` | Kinetic / landing page |
-| 15 | `halo-audio` | `assets/halo-audioUI.png` | Hardware / sound product |
-| 16 | `hexa-cloud` | `assets/hexa-cloudUI.png` | Cloud / infrastructure |
-| 17 | `infinita-fractal` | `assets/infinita-fractalUI.png` | Generative / visual art |
-| 18 | `kestrel-lens` | `assets/kestrel-lensUI.png` | Optics / photography |
-| 19 | `kilnco` | `assets/kilncoUI.png` | Craft / studio showcase |
-| 20 | `kimi-site` | `assets/kimi-siteUI.png` | Personal / editorial web |
-| 21 | `laocoon` | `assets/laocoonUI.png` | Sculpture / gallery UI |
-| 22 | `ledgerly` | `assets/ledgerlyUI.png` | Finance / ledger UI |
-| 23 | `loopstack` | `assets/loopstackUI.png` | DevTools / automation |
-| 24 | `lumora` | `assets/lumoraUI.png` | Lighting / product UI |
-| 25 | `marcus-vane` | `assets/marcus-vaneUI.png` | Creative director bio |
-| 26 | `mercurio-liquid` | `assets/mercurio-liquidUI.png` | Liquid shader concept |
-| 27 | `morphic-ai` | `assets/morphic-aiUI.png` | AI product landing |
-| 28 | `nebula-atlas` | `assets/nebula-atlasUI.png` | Space / data atlas |
-| 29 | `nightgrid` | `assets/nightgridUI.png` | Dark HUD / grid layout |
-| 30 | `northline` | `assets/northlineUI.png` | Navigation / logistics |
-| 31 | `nova-phone` | `assets/nova-phoneUI.png` | Mobile hardware launch |
-| 32 | `orbita-satellite` | `assets/orbita-satelliteUI.png` | Telemetry / aerospace |
-| 33 | `orbit` | `assets/orbitUI.png` | Minimal orbital UI |
-| 34 | `orion-hologram` | `assets/orion-hologramUI.png` | Holographic showcase |
-| 35 | `overload` | `assets/overloadUI.png` | High-contrast / gaming |
-| 36 | `pebble-buds` | `assets/pebble-budsUI.png` | Wearables / e-commerce |
-| 37 | `prism-gallery` | `assets/prism-galleryUI.png` | Gallery / media grid |
-| 38 | `rouge-atelier` | `assets/rouge-atelierUI.png` | Fashion / atelier |
-| 39 | `shoal-ocean` | `assets/shoal-oceanUI.png` | Marine / conservation |
-| 40 | `soda` | `assets/sodaUI.png` | Pop / beverage UI |
-| 41 | `spaceedu-hero` | `assets/spaceedu-heroUI.png` | EdTech / astronomy |
-| 42 | `summit-topo` | `assets/summit-topoUI.png` | Outdoor / topographic |
-| 43 | `sunpress-juice` | `assets/sunpress-juiceUI.png` | Fresh / D2C storefront |
-| 44 | `tidal-retreat` | `assets/tidal-retreatUI.png` | Hospitality / resort |
-| 45 | `tideline-can` | `assets/tideline-canUI.png` | Packaging / launch UI |
-| 46 | `veil-atelier` | `assets/veil-atelierUI.png` | Monochrome / studio |
-| 47 | `velox-kinetic` | `assets/velox-kineticUI.png` | Speed / motion brand |
-| 48 | `home-ui-1` | `assets/HomeUI1.png` | General home concept 01 |
-| 49 | `home-ui-2` | `assets/HomeUI2.png` | General home concept 02 |
-| 50 | `verdant-field` | `assets/verdant-fieldUI.png` | Eco / agri-tech UI |
-| 51 | `voltz-energy` | `assets/voltz-energyUI.png` | Energy / EV platform |
+All **51** UI preview assets are categorized below by domain and design vibe for fast discovery.
 
-> Note: Confirm exact casing for `verdant-fieldUI.png` and `voltz-energyUI.png` against your local `assets/` folder before referencing them in production HTML.
+### 🚀 Tech, SaaS, AI & Infrastructure
+| # | Template Key | Preview Asset | Aesthetic / Focus |
+| :-: | :--- | :--- | :--- |
+| 01 | `ascend` | `assets/ascendUI.png` | SaaS / Growth platform |
+| 02 | `flowstate` | `assets/flowstateUI.png` | Productivity / Workspace |
+| 03 | `focusforge` | `assets/focusforgeUI.png` | Focus / Deep-work utility |
+| 04 | `hexa-cloud` | `assets/hexa-cloudUI.png` | Cloud / Infrastructure |
+| 05 | `ledgerly` | `assets/ledgerlyUI.png` | FinTech / Ledger dashboard |
+| 06 | `loopstack` | `assets/loopstackUI.png` | DevTools / Automation |
+| 07 | `morphic-ai` | `assets/morphic-aiUI.png` | AI / Next-gen product landing |
+| 08 | `nightgrid` | `assets/nightgridUI.png` | Dark HUD / Tactical grid |
+| 09 | `northline` | `assets/northlineUI.png` | Navigation / Logistics |
+| 10 | `overload` | `assets/overloadUI.png` | High-contrast / Gaming tech |
+| 11 | `voltz-energy` | `assets/voltz-energyUI.png` | Clean Energy / EV platform |
+
+### 🌌 3D, Motion, Space & Experimental
+| # | Template Key | Preview Asset | Aesthetic / Focus |
+| :-: | :--- | :--- | :--- |
+| 12 | `aquor-ripple` | `assets/aquor-rippleUI.png` | Fluid / Ripple motion UI |
+| 13 | `auralis-aurora` | `assets/auralis-auroraUI.png` | Atmospheric / Aurora gradient |
+| 14 | `ember-planet` | `assets/ember-planetUI.png` | Sci-fi / 3D planetary hero |
+| 15 | `gravity` | `assets/gravityUI.png` | Kinetic / Physics landing |
+| 16 | `infinita-fractal` | `assets/infinita-fractalUI.png` | Generative / Fractal visuals |
+| 17 | `mercurio-liquid` | `assets/mercurio-liquidUI.png` | Liquid shader / Metallic UI |
+| 18 | `nebula-atlas` | `assets/nebula-atlasUI.png` | Space / Interactive data atlas |
+| 19 | `orbit` | `assets/orbitUI.png` | Minimal orbital geometry |
+| 20 | `orbita-satellite` | `assets/orbita-satelliteUI.png` | Telemetry / Aerospace HUD |
+| 21 | `orion-hologram` | `assets/orion-hologramUI.png` | Holographic showcase |
+| 22 | `spaceedu-hero` | `assets/spaceedu-heroUI.png` | EdTech / Astronomy hero |
+| 23 | `velox-kinetic` | `assets/velox-kineticUI.png` | High-speed / Kinetic brand |
+
+### 🛍️ E-Commerce, Hardware & Lifestyle Brands
+| # | Template Key | Preview Asset | Aesthetic / Focus |
+| :-: | :--- | :--- | :--- |
+| 24 | `aurelle-watch` | `assets/aurelle-watchUI.png` | Luxury / Horology showcase |
+| 25 | `brewzero` | `assets/brewzeroUI.png` | Craft beverage / Modern retail |
+| 26 | `cirrus-air` | `assets/cirrus-airUI.png` | Clean / Aviation & lifestyle |
+| 27 | `crumb-bakery` | `assets/crumb-bakeryUI.png` | Artisanal / Food storefront |
+| 28 | `dunmore-whisky` | `assets/dunmore-whiskyUI.png` | Heritage / Spirits brand |
+| 29 | `fizzo-cola` | `assets/fizzo-colaUI.png` | Bold / Consumer beverage |
+| 30 | `halo-audio` | `assets/halo-audioUI.png` | Audio hardware / Acoustics |
+| 31 | `kestrel-lens` | `assets/kestrel-lensUI.png` | Optics / Camera hardware |
+| 32 | `lumora` | `assets/lumoraUI.png` | Smart lighting / Product UI |
+| 33 | `nova-phone` | `assets/nova-phoneUI.png` | Mobile hardware launch |
+| 34 | `pebble-buds` | `assets/pebble-budsUI.png` | Wearables / Audio e-commerce |
+| 35 | `soda` | `assets/sodaUI.png` | Pop / Vibrant beverage UI |
+| 36 | `sunpress-juice` | `assets/sunpress-juiceUI.png` | Fresh / D2C storefront |
+| 37 | `tideline-can` | `assets/tideline-canUI.png` | Packaging / Product launch |
+
+### 🎨 Portfolios, Studios, Editorial & Nature
+| # | Template Key | Preview Asset | Aesthetic / Focus |
+| :-: | :--- | :--- | :--- |
+| 38 | `dev-malhotra` | `assets/dev-malhotraUI.png` | Developer portfolio |
+| 39 | `kilnco` | `assets/kilncoUI.png` | Craft / Ceramics studio |
+| 40 | `kimi-site` | `assets/kimi-siteUI.png` | Personal / Editorial web |
+| 41 | `laocoon` | `assets/laocoonUI.png` | Sculpture / Museum gallery |
+| 42 | `marcus-vane` | `assets/marcus-vaneUI.png` | Creative director bio |
+| 43 | `prism-gallery` | `assets/prism-galleryUI.png` | Gallery / Media masonry grid |
+| 44 | `rouge-atelier` | `assets/rouge-atelierUI.png` | Fashion / Luxury atelier |
+| 45 | `shoal-ocean` | `assets/shoal-oceanUI.png` | Marine / Ocean conservation |
+| 46 | `summit-topo` | `assets/summit-topoUI.png` | Outdoor / Topographic |
+| 47 | `tidal-retreat` | `assets/tidal-retreatUI.png` | Hospitality / Coastal resort |
+| 48 | `veil-atelier` | `assets/veil-atelierUI.png` | Monochrome / Minimal studio |
+| 49 | `verdant-field` | `assets/verdant-fieldUI.png` | Eco / Agri-tech landscape |
+| 50 | `home-ui-1` | `assets/HomeUI1.png` | General home concept 01 |
+| 51 | `home-ui-2` | `assets/HomeUI2.png` | General home concept 02 |
+
+> **Asset Verification Note:** Please verify exact file casing for `verdant-fieldUI.png` and `voltz-energyUI.png` against your local `assets/` directory before deploying to case-sensitive servers (Linux/GitHub Pages).
 
 ---
 
-## Usage Workflow
+## ⚡ Quick Start
 
-1. Browse the **Template Catalog** or open the screenshot inside `assets/`.
-2. Locate the matching template folder/snippet inside `templates/`.
-3. Copy the markup, styles, and scripts into your project, then swap in your brand copy and media paths.
+1. **Explore** the visual index in the [Template Catalog](#-template-catalog) or browse `assets/` locally.
+2. **Locate** the matching source folder inside `templates/<template-key>/`.
+3. **Copy** the HTML/CSS/JS bundle into your own web project.
+4. **Customize** text, brand colors, and media paths—and ship!
 
 ---
 
-## Git Workflow
+## 🛠️ Git Commit Protocol
 
-Add new UI previews one template at a time so history stays clean:
+To maintain a clean, searchable repository history, commit each asset or template atomically:
 
 ```bash
-git add "assets/<template-name>UI.png" && git commit -m "feat(assets): add home UI preview for <template-name> template"
+git add "assets/<template-key>UI.png" && git commit -m "feat(assets): add home UI preview for <template-key> template"
 ```
+
+**Prefix Convention:**
+- `feat(assets):` — Adding a new template UI preview screenshot.
+- `feat(template):` — Adding or updating source code inside `templates/`.
+- `docs:` — Updating `README.md` or catalog documentation.
+- `fix(ui):` — Visual/layout adjustments or broken asset path fixes.
 
 ---
 
-## License
+## 🗺️ Roadmap
 
-Released under the **MIT License** unless stated otherwise inside an individual template subfolder.
+- [x] Curate and commit 51+ home UI preview assets (`assets/`).
+- [x] Establish atomic Git commit workflow and documentation.
+- [ ] Populate full copy-ready source bundles inside `templates/`.
+- [ ] Add live preview links & interactive search/filter web UI.
+- [ ] Add one-click "Copy Code" functionality with toast notifications.
+
+---
+
+## 📄 License
+
+This repository is distributed under the **MIT License**. See the `LICENSE` file for more information. Individual templates inside `templates/` follow the same license unless explicitly noted otherwise.
+
+<div align="center">
+  <br />
+  <sub>Built with precision for developers who care about great UI.</sub>
+</div>
